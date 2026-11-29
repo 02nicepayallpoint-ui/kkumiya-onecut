@@ -1553,6 +1553,25 @@ class Handler(SimpleHTTPRequestHandler):
                 self.end_headers();self.wfile.write(data)
             except ValueError as exc:return self.send_json(404,{'error':str(exc)})
             return
+        if route == '/api/speak':
+            # 모바일 WebView처럼 speechSynthesis가 없는 환경을 위한 서버 TTS.
+            from urllib.parse import parse_qs
+            q=parse_qs(urlparse(self.path).query)
+            text=q.get('text',[''])[0][:300]
+            if not text.strip():return self.send_json(400,{'error':'읽을 텍스트가 없습니다.'})
+            url='https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q='+quote(text)
+            try:
+                req=Request(url,headers={'User-Agent':'Mozilla/5.0'})
+                with urlopen(req,timeout=20) as resp:data=resp.read()
+                if not data:raise ValueError('빈 응답')
+                self.send_response(200)
+                self.send_header('Content-Type','audio/mpeg')
+                self.send_header('Content-Length',str(len(data)))
+                self.send_header('Cache-Control','public, max-age=86400')
+                self.end_headers();self.wfile.write(data)
+            except Exception as exc:
+                self.send_json(502,{'error':'음성 생성 실패: '+str(exc)[:120]})
+            return
         if route == '/api/health':
             return self.send_json(200, {'server':'onecut-v5.3.0', 'ai_key_set':bool(os.environ.get('OPENAI_API_KEY','').strip()),
                 'cloud_configured':CLOUD_ENABLED,'cloud_missing':[name for name in ('SUPABASE_URL','SUPABASE_ANON_KEY','SUPABASE_SERVICE_ROLE_KEY') if not os.environ.get(name)],

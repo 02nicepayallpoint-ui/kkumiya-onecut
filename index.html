@@ -380,46 +380,31 @@ function updateSpeechButtons(){
    if(stopBtn)stopBtn.disabled=!(speechMode===kind&&speechCardId===cards[idx]?.id);
  }
 }
+// 서버 TTS(/api/speak) 기반 재생 — 모바일/WebView에서 speechSynthesis가 없어도 동작
+let speechAudio=null;
 function stopSpeech(){
  speechSession++;speechRepeat=false;speechMode='';speechCardId='';
- if('speechSynthesis' in window)window.speechSynthesis.cancel();
+ if(speechAudio){try{speechAudio.pause();speechAudio.currentTime=0}catch(e){}speechAudio=null}
  updateSpeechButtons();
-}
-function speechVoices(){try{return window.speechSynthesis.getVoices()||[]}catch{return []}}
-function pickVoice(){
- const v=speechVoices();
- return v.find(x=>/en[-_]us/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;
-}
-// 모바일은 voices가 비동기 로드되고 cancel 직후 speak이 씹히는 경우가 많다 → 지연+재시도
-function speakWhenReady(text,session,repeat,kind,attempt){
- if(session!==speechSession)return;
- if(attempt>6){if(session===speechSession)stopSpeech();return}
- const voices=speechVoices();
- if(!voices.length){setTimeout(()=>speakWhenReady(text,session,repeat,kind,attempt+1),120);return}
- const u=new SpeechSynthesisUtterance(text);
- u.lang='en-US';u.rate=.85;u.pitch=1;
- const voice=pickVoice();if(voice)u.voice=voice;
- let ended=false;
- u.onend=()=>{if(ended||session!==speechSession)return;ended=true;
-  if(repeat&&speechRepeat&&speechCardId===cards[idx]?.id){setTimeout(()=>speakWhenReady(text,session,true,kind,0),60)}
-  else stopSpeech();};
- u.onerror=(ev)=>{if(ended||session!==speechSession)return;ended=true;
-  if(attempt<3)setTimeout(()=>speakWhenReady(text,session,repeat,kind,attempt+1),200);
-  else stopSpeech();};
- try{window.speechSynthesis.speak(u)}catch(err){if(attempt<3)setTimeout(()=>speakWhenReady(text,session,repeat,kind,attempt+1),200);else stopSpeech()}
 }
 function playSpeech(text,kind,repeat){
- if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){
-   alert('이 환경에서는 음성 합성을 지원하지 않습니다.');return;
- }
  stopSpeech();
  if(!String(text||'').trim())return;
- speechRepeat=repeat;speechMode=kind;speechCardId=cards[idx]?.id||'';
+ speechRepeat=!!repeat;speechMode=kind;speechCardId=cards[idx]?.id||'';
  const session=++speechSession;
  updateSpeechButtons();
- setTimeout(()=>speakWhenReady(text,session,repeat,kind,0),140);
+ const audio=new Audio('/api/speak?text='+encodeURIComponent(String(text).slice(0,300)));
+ speechAudio=audio;
+ audio.preload='auto';
+ audio.onended=()=>{
+  if(session!==speechSession)return;
+  if(speechRepeat&&speechCardId===cards[idx]?.id){setTimeout(()=>{if(session===speechSession)playSpeech(text,kind,true)},80)}
+  else stopSpeech();
+ };
+ audio.onerror=()=>{if(session===speechSession){stopSpeech();alert('음성을 불러오지 못했습니다. 네트워크 연결을 확인해 주세요.')}};
+ const p=audio.play();
+ if(p&&typeof p.catch==='function')p.catch(()=>{if(session===speechSession)alert('음성 재생이 차단되었습니다. 화면을 한 번 더 터치해 주세요.')});
 }
-if('speechSynthesis' in window){try{window.speechSynthesis.onvoiceschanged=()=>{speechVoices()}}catch(e){}}
 function toggleRepeat(text,kind){
  if(speechRepeat&&speechMode===kind&&speechCardId===cards[idx]?.id){stopSpeech();return;}
  playSpeech(text,kind,true);
