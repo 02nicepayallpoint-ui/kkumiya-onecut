@@ -12,6 +12,18 @@
 .onecut-meaning{display:table;max-width:100%;margin:0 auto 15px;background:#ffe36e;border:1px solid #ebcd4c;border-radius:24px;padding:9px 18px;font-size:17px;font-weight:850;color:#172338}
 .onecut-scene{border:1px solid #eef0f4;border-radius:13px;overflow:hidden;background:#fff;min-height:180px;display:grid;place-items:center}
 .module-tabs{display:flex;gap:8px;align-items:center;padding:6px 10px;background:#f6f7fa;border:1px solid #e6e9ee;border-radius:12px}
+.unit-home{padding:8px 0}
+.level-block{margin:18px 0}
+.level-block h3{margin:0 0 12px;color:#42516b}
+.unit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.unit-card{display:flex;flex-direction:column;gap:4px;padding:18px;border:1px solid #e6e9ee;border-radius:14px;background:#fff;text-align:left;cursor:pointer;box-shadow:0 6px 18px #263d6a08}
+.unit-card:hover{border-color:#e75c54;transform:translateY(-2px)}
+.unit-card b{font-size:20px;color:#172338}
+.unit-card span{font-size:14px;color:#e75c54;font-weight:800}
+.unit-card small{color:#708097;font-size:12px}
+.unit-banner{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 14px;padding:12px 14px;border-radius:12px;background:#172338;color:#fff}
+.unit-banner b{font-size:16px}
+.unit-banner .btn{background:#fff;color:#172338}
 .exam-wrong-help{margin:12px 0;padding:14px;border-radius:12px;background:#fff7f5;border:1px solid #f5c6be}
 .exam-wrong-help .exam-example{font-size:16px;font-weight:700;margin:10px 0 4px}
 .exam-wrong-help .muted,.exam-wrong-help .small{margin:2px 0}
