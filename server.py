@@ -927,8 +927,8 @@ def cloud_backup_assets(cards, previous_cards=None):
 
 
 def cloud_public_image_path(rel):
-    if isinstance(rel,str) and rel.startswith('assets/'):
-        return '/api/public-image?path='+quote(rel,safe='')
+    # Published images are committed to the repo and served as static files,
+    # so the browser loads them directly without a DB round-trip per image.
     return rel
 
 
@@ -1515,8 +1515,12 @@ class Handler(SimpleHTTPRequestHandler):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
     def end_headers(self):
-        # Prevent stale JavaScript or HTML after local upgrades.
-        self.send_header('Cache-Control', 'no-store, max-age=0')
+        # Static images are immutable and cached by the CDN/browser; HTML/JS stay fresh.
+        route = self.path.split('?', 1)[0].lower()
+        if route.endswith(('.webp', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.ico')):
+            self.send_header('Cache-Control', 'public, max-age=31536000, immutable')
+        else:
+            self.send_header('Cache-Control', 'no-store, max-age=0')
         super().end_headers()
 
     def send_json(self, code, data):
