@@ -1,0 +1,1315 @@
+{
+  "cards": [
+    {
+      "id": "package-1795775684504-0",
+      "ipa": "/pʌls/",
+      "pos": "미확인",
+      "word": "pulse",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 손목에서 규칙적으로 뛰는 맥박을 확인한다. · 강세는 엑셀 값 사용",
+      "scene": "의료진이나 운동 중인 사람이 손목에 손가락을 대어 맥박을 확인하는 장면. 맥박을 재는 행동이 한눈에 보이게 연출한다.",
+      "hangul": "펄스",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        5
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "pulse_맥박.png",
+          "newImage": "assets/generated/package_20261127_103439_935168.png"
+        }
+      ],
+      "meaning": "맥박",
+      "mnemonic": "펄스 → 팔 쓰윽 짚어 맥박!",
+      "sceneImage": "assets/generated/package_20261127_103439_935168.png",
+      "stressMark": "[pulse]",
+      "excelImport": {
+        "footer": "손목에서 규칙적으로 뛰는 맥박을 확인한다.",
+        "dialogue": "맥박이 뛰고 있어!",
+        "sourceRow": 2,
+        "stressMark": "[pulse]",
+        "packageImport": true
+      },
+      "sceneSpeech": "맥박이 뛰고 있어!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.510Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103439_935168.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-1",
+      "ipa": "/ˈtɑːksɪk/",
+      "pos": "미확인",
+      "word": "toxic",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 사람이나 생물에 해로운 독성을 가진 상태다. · 강세는 엑셀 값 사용",
+      "scene": "연구실이나 산업 현장에서 경고 표시가 붙은 유독 물질을 발견하고 연구원이 위험성을 알리는 장면.",
+      "hangul": "톡식",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "toxic_유독한.png",
+          "newImage": "assets/generated/package_20261127_103442_515090.png"
+        }
+      ],
+      "meaning": "유독한",
+      "mnemonic": "톡식 → 독성 물질이라 톡 쏘듯 위험해!",
+      "sceneImage": "assets/generated/package_20261127_103442_515090.png",
+      "stressMark": "[tox]ic",
+      "excelImport": {
+        "footer": "사람이나 생물에 해로운 독성을 가진 상태다.",
+        "dialogue": "이건 유독한 물질이야!",
+        "sourceRow": 3,
+        "stressMark": "[tox]ic",
+        "packageImport": true
+      },
+      "sceneSpeech": "이건 유독한 물질이야!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103442_515090.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-2",
+      "ipa": "/ɪnˈtɑːksɪkeɪt/",
+      "pos": "미확인",
+      "word": "intoxicate",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 술이나 강한 분위기가 사람을 취하게 만든다. · 강세는 엑셀 값 사용",
+      "scene": "분위기 있는 라운지에서 성인 여성이 칵테일을 마신 뒤 얼굴이 붉어지고 살짝 취한 표정을 짓는 장면. 의상은 학생용 학습 콘텐츠에 맞게 단정하고 노출이 적다.",
+      "hangul": "인톡시케이트",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "intoxicate_취하게하다.png",
+          "newImage": "assets/generated/package_20261127_103438_584490.png"
+        }
+      ],
+      "meaning": "취하게 하다",
+      "mnemonic": "인톡시케이트 → 한 잔에 톡! 취하게",
+      "sceneImage": "assets/generated/package_20261127_103438_584490.png",
+      "stressMark": "in[tox]icate",
+      "excelImport": {
+        "footer": "술이나 강한 분위기가 사람을 취하게 만든다.",
+        "dialogue": "와… 이 칵테일 정말 취하게 하네!",
+        "sourceRow": 4,
+        "stressMark": "in[tox]icate",
+        "packageImport": true
+      },
+      "sceneSpeech": "와… 이 칵테일 정말 취하게 하네!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103438_584490.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-3",
+      "ipa": "/ˈtɑːksɪn/",
+      "pos": "미확인",
+      "word": "toxin",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 생물이나 물질에서 만들어진 해로운 독성 성분이다. · 강세는 엑셀 값 사용",
+      "scene": "연구원이 샘플이나 오염 물질을 검사하며 독소 성분을 찾아내는 장면. 위험 표식이나 검사 장비로 독소임을 분명하게 보여 준다.",
+      "hangul": "톡신",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "toxin_독소.png",
+          "newImage": "assets/generated/package_20261127_103442_923449.png"
+        }
+      ],
+      "meaning": "독소",
+      "mnemonic": "톡신 → 몸속에 들어온 독소!",
+      "sceneImage": "assets/generated/package_20261127_103442_923449.png",
+      "stressMark": "[tox]in",
+      "excelImport": {
+        "footer": "생물이나 물질에서 만들어진 해로운 독성 성분이다.",
+        "dialogue": "이 안에 독소가 있어!",
+        "sourceRow": 5,
+        "stressMark": "[tox]in",
+        "packageImport": true
+      },
+      "sceneSpeech": "이 안에 독소가 있어!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103442_923449.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-4",
+      "ipa": "/strɪŋ/",
+      "pos": "미확인",
+      "word": "string",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 물건을 묶거나 연결하는 가늘고 긴 끈이다. · 강세는 엑셀 값 사용",
+      "scene": "서로 다른 인물이 운동화 끈이나 포장 끈을 손으로 묶는 장면. 실제 끈이 눈에 잘 보이도록 표현한다.",
+      "hangul": "스트링",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        6
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "string_끈.png",
+          "newImage": "assets/generated/package_20261127_103442_085907.png"
+        }
+      ],
+      "meaning": "끈",
+      "mnemonic": "스트링 → 스트링을 당겨 끈을 묶어!",
+      "sceneImage": "assets/generated/package_20261127_103442_085907.png",
+      "stressMark": "[string]",
+      "excelImport": {
+        "footer": "물건을 묶거나 연결하는 가늘고 긴 끈이다.",
+        "dialogue": "끈을 단단히 묶자!",
+        "sourceRow": 6,
+        "stressMark": "[string]",
+        "packageImport": true
+      },
+      "sceneSpeech": "끈을 단단히 묶자!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103442_085907.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-5",
+      "ipa": "/ə strɪŋ əv/",
+      "pos": "미확인",
+      "word": "a string of",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 여러 사건이나 일이 끈처럼 연속해서 이어진다. · 강세는 엑셀 값 사용",
+      "scene": "여러 사건이나 일이 시간 순서대로 연속해서 이어지는 모습을 사람과 상황 카드들이 줄처럼 연결된 장면으로 표현한다.",
+      "hangul": "어 스트링 오브",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        8
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "a_string_of_일련의.png",
+          "newImage": "assets/generated/package_20261127_103434_257047.png"
+        }
+      ],
+      "meaning": "일련의",
+      "mnemonic": "a string of → 끈처럼 줄줄이 이어진 일련의",
+      "sceneImage": "assets/generated/package_20261127_103434_257047.png",
+      "stressMark": "a [string] of",
+      "excelImport": {
+        "footer": "여러 사건이나 일이 끈처럼 연속해서 이어진다.",
+        "dialogue": "사건이 줄줄이 이어졌어!",
+        "sourceRow": 7,
+        "stressMark": "a [string] of",
+        "packageImport": true
+      },
+      "sceneSpeech": "사건이 줄줄이 이어졌어!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103434_257047.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-6",
+      "ipa": "/fɪks/",
+      "pos": "미확인",
+      "word": "fix",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 고장 나거나 문제가 생긴 것을 정상 상태로 고친다. · 강세는 엑셀 값 사용",
+      "scene": "기술자나 학생이 고장 난 전자기기나 자전거를 공구로 수리하는 장면. 고장 전후가 명확히 느껴지게 한다.",
+      "hangul": "픽스",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "fix_고치다.png",
+          "newImage": "assets/generated/package_20261127_103436_723174.png"
+        }
+      ],
+      "meaning": "고치다",
+      "mnemonic": "픽스 → 픽! 고장 난 걸 고쳐!",
+      "sceneImage": "assets/generated/package_20261127_103436_723174.png",
+      "stressMark": "[fix]",
+      "excelImport": {
+        "footer": "고장 나거나 문제가 생긴 것을 정상 상태로 고친다.",
+        "dialogue": "내가 금방 고쳐 줄게!",
+        "sourceRow": 8,
+        "stressMark": "[fix]",
+        "packageImport": true
+      },
+      "sceneSpeech": "내가 금방 고쳐 줄게!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103436_723174.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-7",
+      "ipa": "/flɔː/",
+      "pos": "미확인",
+      "word": "flaw",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 완전하지 못하게 만드는 작은 흠이나 결점이다. · 강세는 엑셀 값 사용",
+      "scene": "검사자가 제품이나 보석, 도자기 등을 자세히 살펴보다 작은 흠이나 결점을 발견하는 장면.",
+      "hangul": "플로",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "flaw_결점.png",
+          "newImage": "assets/generated/package_20261127_103437_204288.png"
+        }
+      ],
+      "meaning": "결점",
+      "mnemonic": "플로 → 흠이 보여, 결점 발견!",
+      "sceneImage": "assets/generated/package_20261127_103437_204288.png",
+      "stressMark": "[flaw]",
+      "excelImport": {
+        "footer": "완전하지 못하게 만드는 작은 흠이나 결점이다.",
+        "dialogue": "여기 작은 결점이 있어!",
+        "sourceRow": 9,
+        "stressMark": "[flaw]",
+        "packageImport": true
+      },
+      "sceneSpeech": "여기 작은 결점이 있어!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103437_204288.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-8",
+      "ipa": "/sɔːr/",
+      "pos": "미확인",
+      "word": "sore",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 몸의 한 부분이 욱신거리거나 쓰라리게 아픈 상태다. · 강세는 엑셀 값 사용",
+      "scene": "운동 후 근육통이 있거나 상처 난 부위를 손으로 짚으며 아파하는 인물의 장면. 과한 부상 표현은 피한다.",
+      "hangul": "소어",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "sore_아픈.png",
+          "newImage": "assets/generated/package_20261127_103441_566813.png"
+        }
+      ],
+      "meaning": "아픈",
+      "mnemonic": "소어 → 손이 아파, 소리 날 만큼 아파!",
+      "sceneImage": "assets/generated/package_20261127_103441_566813.png",
+      "stressMark": "[sore]",
+      "excelImport": {
+        "footer": "몸의 한 부분이 욱신거리거나 쓰라리게 아픈 상태다.",
+        "dialogue": "아야, 여기가 아파!",
+        "sourceRow": 10,
+        "stressMark": "[sore]",
+        "packageImport": true
+      },
+      "sceneSpeech": "아야, 여기가 아파!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103441_566813.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-9",
+      "ipa": "/dɑːt/",
+      "pos": "미확인",
+      "word": "dot",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 아주 작게 찍힌 둥근 표시나 점이다. · 강세는 엑셀 값 사용",
+      "scene": "디자이너나 학생이 종이나 화면에 작은 점을 찍는 장면. 여러 선과 면 사이에서 작은 점 하나가 명확히 보이게 한다.",
+      "hangul": "닷",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "dot_점.png",
+          "newImage": "assets/generated/package_20261127_103436_316058.png"
+        }
+      ],
+      "meaning": "점",
+      "mnemonic": "닷 → 딱 찍힌 작은 점!",
+      "sceneImage": "assets/generated/package_20261127_103436_316058.png",
+      "stressMark": "[dot]",
+      "excelImport": {
+        "footer": "아주 작게 찍힌 둥근 표시나 점이다.",
+        "dialogue": "여기 점 하나 찍어!",
+        "sourceRow": 11,
+        "stressMark": "[dot]",
+        "packageImport": true
+      },
+      "sceneSpeech": "여기 점 하나 찍어!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103436_316058.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-10",
+      "ipa": "/def/",
+      "pos": "미확인",
+      "word": "deaf",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 청각장애가 있는 손님이 메모로 자연스럽게 소통한다. · 강세는 엑셀 값 사용",
+      "scene": "카페에서 청각장애가 있는 손님이 휴대폰 메모 화면을 보여 주며 주문하고, 바리스타가 메모를 보며 자연스럽게 응대한다.",
+      "hangul": "데프",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "deaf_귀가들리지않는.png",
+          "newImage": "assets/generated/package_20261127_103435_796425.png"
+        }
+      ],
+      "meaning": "귀가 들리지 않는",
+      "mnemonic": "데프 → 대답은 메모로 풀어서",
+      "sceneImage": "assets/generated/package_20261127_103435_796425.png",
+      "stressMark": "[deaf]",
+      "excelImport": {
+        "footer": "청각장애가 있는 손님이 메모로 자연스럽게 소통한다.",
+        "dialogue": "메모로 주문할게요.",
+        "sourceRow": 12,
+        "stressMark": "[deaf]",
+        "packageImport": true
+      },
+      "sceneSpeech": "메모로 주문할게요.",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103435_796425.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-11",
+      "ipa": "/ˌklæsɪfɪˈkeɪʃən/",
+      "pos": "미확인",
+      "word": "classification",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 공통 특징에 따라 나눈 결과가 분류 체계가 된다. · 강세는 엑셀 값 사용",
+      "scene": "생물 수업에서 교사가 학생들에게 분류표를 가리키며 계, 문, 강, 목, 과, 속, 종으로 이어지는 생물 분류 체계를 설명한다.",
+      "hangul": "클래시피케이션",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        8,
+        10
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "classification_분류.png",
+          "newImage": "assets/generated/package_20261127_103434_936290.png"
+        }
+      ],
+      "meaning": "분류",
+      "mnemonic": "클래시피케이션 → 분류 체계!",
+      "sceneImage": "assets/generated/package_20261127_103434_936290.png",
+      "stressMark": "classifi[ca]tion",
+      "excelImport": {
+        "footer": "공통 특징에 따라 나눈 결과가 분류 체계가 된다.",
+        "dialogue": "이게 생물 분류 체계야!",
+        "sourceRow": 13,
+        "stressMark": "classifi[ca]tion",
+        "packageImport": true
+      },
+      "sceneSpeech": "이게 생물 분류 체계야!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103434_936290.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-12",
+      "ipa": "/ˈklæsɪfaɪ/",
+      "pos": "미확인",
+      "word": "classify",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 기준에 따라 자료와 사물을 종류별로 분류한다. · 강세는 엑셀 값 사용",
+      "scene": "교실이나 사무 공간에서 자료와 사물을 기준에 따라 도서, 문서, 학용품처럼 종류별로 나누어 정리하고 있다.",
+      "hangul": "클래시파이",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        5
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "classify_분류하다.png",
+          "newImage": "assets/generated/package_20261127_103435_372710.png"
+        }
+      ],
+      "meaning": "분류하다",
+      "mnemonic": "클래시파이 → 클래스를 나눠 분류!",
+      "sceneImage": "assets/generated/package_20261127_103435_372710.png",
+      "stressMark": "[class]ify",
+      "excelImport": {
+        "footer": "기준에 따라 자료와 사물을 종류별로 분류한다.",
+        "dialogue": "종류별로 나눠 분류하자!",
+        "sourceRow": 14,
+        "stressMark": "[class]ify",
+        "packageImport": true
+      },
+      "sceneSpeech": "종류별로 나눠 분류하자!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103435_372710.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-13",
+      "ipa": "/ˈwɪtnəs/",
+      "pos": "미확인",
+      "word": "witness",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 재치 있게 답하는 증인이 법정에서 증언한다. · 강세는 엑셀 값 사용",
+      "scene": "법정에서 한 증인이 증인석에 앉아 자신감 있고 재치 있는 표정으로 질문에 답하며 증언하고 있다.",
+      "hangul": "위트니스",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "witness_증인.png",
+          "newImage": "assets/generated/package_20261127_103443_904653.png"
+        }
+      ],
+      "meaning": "증인",
+      "mnemonic": "위트니스 → 위트있게 대답하는 증인",
+      "sceneImage": "assets/generated/package_20261127_103443_904653.png",
+      "stressMark": "[wit]ness",
+      "excelImport": {
+        "footer": "재치 있게 답하는 증인이 법정에서 증언한다.",
+        "dialogue": "위트 있게 대답할게요!",
+        "sourceRow": 15,
+        "stressMark": "[wit]ness",
+        "packageImport": true
+      },
+      "sceneSpeech": "위트 있게 대답할게요!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103443_904653.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-14",
+      "ipa": "/ˈɡɪlti/",
+      "pos": "미확인",
+      "word": "guilty",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 수상한 표정과 행동 때문에 유죄의 티가 난다. · 강세는 엑셀 값 사용",
+      "scene": "심문실에서 남성이 길에서 주웠다고 둘러대지만 표정과 행동이 수상해 죄를 지은 듯한 분위기가 드러나고, 조사관이 이를 예리하게 살펴본다.",
+      "hangul": "길티",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "guilty_유죄의.png",
+          "newImage": "assets/generated/package_20261127_103438_166256.png"
+        }
+      ],
+      "meaning": "유죄의",
+      "mnemonic": "길티 → 길에서 주운 티가 나...",
+      "sceneImage": "assets/generated/package_20261127_103438_166256.png",
+      "stressMark": "[guil]ty",
+      "excelImport": {
+        "footer": "수상한 표정과 행동 때문에 유죄의 티가 난다.",
+        "dialogue": "길에서 주운 티가 나...",
+        "sourceRow": 16,
+        "stressMark": "[guil]ty",
+        "packageImport": true
+      },
+      "sceneSpeech": "길에서 주운 티가 나...",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103438_166256.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-15",
+      "ipa": "/ɡɪlt/",
+      "pos": "미확인",
+      "word": "guilt",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 실수한 뒤 계속 마음에 걸려 깊은 죄책감을 느낀다. · 강세는 엑셀 값 사용",
+      "scene": "직장에서 한 사람이 실수한 일을 계속 지적받고 있으며, 당사자는 고개를 숙인 채 깊이 반성하고 마음속 죄책감을 느낀다.",
+      "hangul": "길트",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        5
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "guilt_죄책감.png",
+          "newImage": "assets/generated/package_20261127_103437_774403.png"
+        }
+      ],
+      "meaning": "죄책감",
+      "mnemonic": "길트 → 길게 트집 잡아...",
+      "sceneImage": "assets/generated/package_20261127_103437_774403.png",
+      "stressMark": "[guilt]",
+      "excelImport": {
+        "footer": "실수한 뒤 계속 마음에 걸려 깊은 죄책감을 느낀다.",
+        "dialogue": "길게 트집 잡으니 더 미안해...",
+        "sourceRow": 17,
+        "stressMark": "[guilt]",
+        "packageImport": true
+      },
+      "sceneSpeech": "길게 트집 잡으니 더 미안해...",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103437_774403.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-16",
+      "ipa": "/lɔːntʃ/",
+      "pos": "미확인",
+      "word": "launch",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 새 제품이나 서비스를 공식적으로 출시한다. · 강세는 엑셀 값 사용",
+      "scene": "무대 위 런칭 행사에서 발표자가 새 제품을 들어 보이며 관객 앞에서 공식 출시를 알리고 있다.",
+      "hangul": "론치",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        6
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "launch_출시하다.png",
+          "newImage": "assets/generated/package_20261127_103439_373204.png"
+        }
+      ],
+      "meaning": "출시하다",
+      "mnemonic": "론치 → 런칭 행사로 출시!",
+      "sceneImage": "assets/generated/package_20261127_103439_373204.png",
+      "stressMark": "[launch]",
+      "excelImport": {
+        "footer": "새 제품이나 서비스를 공식적으로 출시한다.",
+        "dialogue": "드디어 오늘 출시합니다!",
+        "sourceRow": 18,
+        "stressMark": "[launch]",
+        "packageImport": true
+      },
+      "sceneSpeech": "드디어 오늘 출시합니다!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103439_373204.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795775684504-17",
+      "ipa": "/siːd/",
+      "pos": "미확인",
+      "word": "seed",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 화분과 텃밭에 씨앗을 심는다. · 강세는 엑셀 값 사용",
+      "scene": "옥상 텃밭이나 화분 앞에서 한 사람이 손으로 씨앗을 흙에 뿌리며 즐겁게 심기 작업을 하고 있다.",
+      "hangul": "씨드",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "",
+      "history": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "kind": "content-package-import",
+          "filename": "seed_씨앗.png",
+          "newImage": "assets/generated/package_20261127_103440_395891.png"
+        }
+      ],
+      "meaning": "씨앗",
+      "mnemonic": "씨드 → 씨 뿌려!",
+      "sceneImage": "assets/generated/package_20261127_103440_395891.png",
+      "stressMark": "[seed]",
+      "excelImport": {
+        "footer": "화분과 텃밭에 씨앗을 심는다.",
+        "dialogue": "씨부터 뿌리자!",
+        "sourceRow": 19,
+        "stressMark": "[seed]",
+        "packageImport": true
+      },
+      "sceneSpeech": "씨부터 뿌리자!",
+      "translation": "",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-27T10:34:44.513Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261127_103440_395891.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "idiot-n",
+      "ipa": "[ˈɪd.i.ət]",
+      "pos": "명사",
+      "word": "idiot",
+      "flags": [],
+      "image": "assets/idiot.webp",
+      "notes": "이디오 커피 간판과 이디아 착각이 구분되어야 함. 기존 시안은 재검수 필요.",
+      "scene": "이디오 커피 앞에서 약속 장소를 잘못 읽은 것을 깨닫고 이마를 짚는다.",
+      "hangul": "이디엇",
+      "scores": [
+        25,
+        24,
+        24,
+        19
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        2
+      ],
+      "example": "He felt like an idiot for forgetting the meeting.",
+      "meaning": "바보, 멍청한 사람",
+      "mnemonic": "이디오 커피를 이디아로 착각해 혼자 기다리다, “아, 나 진짜 바보다!”",
+      "sceneImage": "assets/preview/idiot.webp",
+      "translation": "그는 약속을 잊어버려 바보 같다고 느꼈다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "sceneImageMode": "legacy-crop"
+    },
+    {
+      "id": "immense-adj",
+      "ipa": "[ɪˈmens]",
+      "pos": "형용사",
+      "word": "immense",
+      "flags": [],
+      "image": "assets/immense.webp",
+      "notes": "기존 시안은 최종 검수 전.",
+      "scene": "작은 인물이 거대한 맨션을 올려다보며 놀란다.",
+      "hangul": "이멘스",
+      "scores": [
+        25,
+        24,
+        25,
+        19
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        7
+      ],
+      "example": "The building was immense.",
+      "meaning": "거대한, 엄청난",
+      "mnemonic": "이 맨션, 엄청 크네!",
+      "sceneImage": "assets/preview/immense.webp",
+      "translation": "그 건물은 엄청나게 컸다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "sceneImageMode": "legacy-crop"
+    },
+    {
+      "id": "impenetrable-adj",
+      "ipa": "[ɪmˈpen.ɪ.trə.bəl]",
+      "pos": "형용사",
+      "word": "impenetrable",
+      "flags": [
+        "awkward"
+      ],
+      "image": "assets/impenetrable.webp",
+      "notes": "억지 연상으로 보류. 원칙상 공개 금지.",
+      "scene": "두꺼운 철문을 펜으로 뚫으려다 실패한다.",
+      "hangul": "임페너트러블",
+      "scores": [
+        13,
+        16,
+        20,
+        18
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "The forest seemed impenetrable.",
+      "meaning": "뚫을 수 없는, 통과할 수 없는",
+      "mnemonic": "이 펜이 들어? 불가능해!",
+      "sceneImage": "assets/preview/impenetrable.webp",
+      "translation": "그 숲은 통과할 수 없을 것처럼 보였다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "sceneImageMode": "legacy-crop"
+    },
+    {
+      "id": "rebel-n",
+      "ipa": "[ˈreb.əl]",
+      "pos": "명사",
+      "word": "rebel",
+      "flags": [],
+      "image": "assets/rebel-n.webp",
+      "notes": "명사 강세는 첫 음절. 연결 자연스러움 검수.",
+      "scene": "벌을 받으라는 지시에 팔짱을 끼고 반발하는 인물.",
+      "hangul": "레벌",
+      "scores": [
+        21,
+        23,
+        24,
+        19
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "The rebel refused to obey the king.",
+      "meaning": "반항자, 반역자",
+      "mnemonic": "내가 벌 받으라고? 절대 안 해!",
+      "sceneImage": "assets/preview/rebel-n.webp",
+      "translation": "그 반역자는 왕에게 복종하기를 거부했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "sceneImageMode": "legacy-crop"
+    },
+    {
+      "id": "rebel-v",
+      "ipa": "[rɪˈbel]",
+      "pos": "동사",
+      "word": "rebel",
+      "flags": [],
+      "image": "assets/rebel-v.webp",
+      "notes": "동사는 둘째 음절 강세.",
+      "scene": "벨을 누르라는 지시를 들은 사람이 거절하며 반항한다.",
+      "hangul": "리벨",
+      "scores": [
+        22,
+        23,
+        24,
+        19
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "The students rebelled against the rule.",
+      "meaning": "반항하다, 저항하다",
+      "mnemonic": "네가 벨 눌러! 싫어요!",
+      "sceneImage": "assets/preview/rebel-v.webp",
+      "translation": "학생들은 그 규칙에 반항했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "sceneImageMode": "legacy-crop"
+    },
+    {
+      "id": "allow-v",
+      "ipa": "[əˈlaʊ]",
+      "pos": "동사",
+      "word": "allow",
+      "flags": [
+        "awkward"
+      ],
+      "image": "",
+      "notes": "기존 억지 연상 폐기",
+      "scene": "",
+      "hangul": "얼라우",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "rejected",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "",
+      "meaning": "허락하다",
+      "mnemonic": "",
+      "translation": "",
+      "imageChecked": false,
+      "sourceChecked": false
+    },
+    {
+      "id": "belong-v",
+      "ipa": "[bɪˈlɔːŋ]",
+      "pos": "동사",
+      "word": "belong",
+      "flags": [
+        "awkward"
+      ],
+      "image": "",
+      "notes": "기존 억지 연상 폐기",
+      "scene": "",
+      "hangul": "빌롱",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "rejected",
+      "stress": [
+        2,
+        6
+      ],
+      "example": "",
+      "meaning": "~에 속하다",
+      "mnemonic": "",
+      "translation": "",
+      "imageChecked": false,
+      "sourceChecked": false
+    }
+  ],
+  "version": 156
+}

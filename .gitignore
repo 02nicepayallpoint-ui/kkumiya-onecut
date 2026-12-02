@@ -1,0 +1,45 @@
+# secrets — NEVER commit
+onecut.private.env
+onecut.private.env.*
+!onecut.private.env.example
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+local.properties
+secrets/
+.secrets
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# node / capacitor builds
+node_modules/
+dist/
+build/
+out/
+www/node_modules/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/node_modules/
+
+# generated uploads scratch
+murder_temp/
+unit2_temp/
+test_packages/*.zip
+
+# os
+.DS_Store
+Thumbs.db

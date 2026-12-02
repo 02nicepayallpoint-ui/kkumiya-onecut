@@ -1,0 +1,7 @@
+Backup created: 20261201_124621
+Supabase version: 175
+Cards: 154
+Units: 1:42, 2:54, 3:35, 4:23
+Images: 127
+Cards JSON: cloud_backup_v175_20261201_124621.json
+Images ZIP: generated_webp_v175_20261201_124621.zip

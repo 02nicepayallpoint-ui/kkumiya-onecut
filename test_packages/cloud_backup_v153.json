@@ -1,0 +1,4800 @@
+{
+  "cards": [
+    {
+      "id": "package-1795182213457-0",
+      "ipa": "/bʌd/",
+      "pos": "미확인",
+      "word": "bud",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 오래된 벗을 만나 반갑게 인사한다. · 강세는 엑셀 값 사용",
+      "scene": "대학 캠퍼스 앞. 오랜만에 만난 두 남자 친구가 웃으며 어깨동무하고 반갑게 인사한다. 등장인물은 다른 카드와 겹치지 않는 얼굴·헤어스타일·의상으로 표현한다.",
+      "hangul": "벗 → 내 벗!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "Hey, bud, how are you?",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "001_bud_∞╣£Ω╡¼(∞òá∞╣¡).png",
+          "newImage": "assets/generated/package_20261120_134328_494799.png"
+        }
+      ],
+      "meaning": "친구(애칭)",
+      "mnemonic": "오랜만에 만난 친구가 어깨동무를 하며 “내 벗! 오랜만이야!”라고 반긴다. 한국어 벗=친구가 bud의 발음과 뜻을 동시에 잡아준다.",
+      "sceneImage": "assets/generated/package_20261120_134328_494799.png",
+      "stressMark": "[bud]",
+      "excelImport": {
+        "footer": "오래된 벗을 만나 반갑게 인사한다.",
+        "dialogue": "내 벗! 오랜만이야!",
+        "sourceRow": 2,
+        "stressMark": "[bud]",
+        "packageImport": true
+      },
+      "sceneSpeech": "내 벗! 오랜만이야!",
+      "translation": "야, 친구야, 잘 지냈어?",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134328_494799.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-1",
+      "ipa": "/dɪsˈɡʌst/",
+      "pos": "미확인",
+      "word": "disgust",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 보기와 냄새만으로도 강한 혐오감이 든다. · 강세는 엑셀 값 사용",
+      "scene": "음식점 뒷골목. 깔끔한 옷차림의 여성이 넘친 음식물 쓰레기통을 피해 뒤로 물러서며 코를 막고 인상을 찌푸린다. 생활감 있는 실제 공간 느낌으로 표현한다.",
+      "hangul": "뒤에서도 거슬려!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        3,
+        7
+      ],
+      "example": "She looked at the mess with disgust.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "002_disgust_φÿÉ∞ÿñΩ░É.png",
+          "newImage": "assets/generated/package_20261120_134328_995515.png"
+        }
+      ],
+      "meaning": "혐오감",
+      "mnemonic": "음식물 쓰레기 냄새가 너무 심해 멀찍이 돌아선 사람이 코를 막고 “뒤에서도 거슬려!”라고 한다. 뒤에서도 거슬려 → disgust 소리를 떠올리며 강한 혐오감을 연결한다.",
+      "sceneImage": "assets/generated/package_20261120_134328_995515.png",
+      "stressMark": "dis[gust]",
+      "excelImport": {
+        "footer": "보기와 냄새만으로도 강한 혐오감이 든다.",
+        "dialogue": "뒤에서도 거슬려!",
+        "sourceRow": 3,
+        "stressMark": "dis[gust]",
+        "packageImport": true
+      },
+      "sceneSpeech": "뒤에서도 거슬려!",
+      "translation": "그녀는 그 지저분한 것을 혐오스러운 표정으로 바라봤다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134328_995515.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-2",
+      "ipa": "/dɪsˈɡʌstɪŋ/",
+      "pos": "미확인",
+      "word": "disgusting",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 보기만 해도 먹기 싫을 만큼 역겨운 음식이다. · 강세는 엑셀 값 사용",
+      "scene": "분식집 테이블. 한 사람이 여러 음식과 소스를 마구 섞어놓은 그릇을 내밀고, 맞은편 친구는 코를 막으며 몸을 뒤로 젖힌다.",
+      "hangul": "뒤섞었으니… 역겹지!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        3,
+        7
+      ],
+      "example": "The rotten food smells disgusting.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "003_disgusting_∞ù¡Ω▓¿∞Ü┤.png",
+          "newImage": "assets/generated/package_20261120_134329_376801.png"
+        }
+      ],
+      "meaning": "역겨운",
+      "mnemonic": "친구가 이상한 음식들을 마구 한 그릇에 뒤섞어 놓자 상대가 얼굴을 찌푸리며 “뒤섞었으니… 역겹지!”라고 한다. 뒤섞었으니 → disgusting의 리듬과 역겨운 장면을 함께 기억한다.",
+      "sceneImage": "assets/generated/package_20261120_134329_376801.png",
+      "stressMark": "dis[gust]ing",
+      "excelImport": {
+        "footer": "보기만 해도 먹기 싫을 만큼 역겨운 음식이다.",
+        "dialogue": "뒤섞었으니… 역겹지!",
+        "sourceRow": 4,
+        "stressMark": "dis[gust]ing",
+        "packageImport": true
+      },
+      "sceneSpeech": "뒤섞었으니… 역겹지!",
+      "translation": "썩은 음식에서 역겨운 냄새가 난다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134329_376801.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-3",
+      "ipa": "/ˈɔːθər/",
+      "pos": "미확인",
+      "word": "author",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 마감에 쫓긴 작가가 서둘러 원고를 쓴다. · 강세는 엑셀 값 사용",
+      "scene": "출판사 작업실. 세련된 여성 작가가 노트북 앞에서 원고를 쓰고 있고, 편집자가 시계를 가리키며 마감을 재촉한다. 노트북 화면은 항상 작가 쪽을 향한다.",
+      "hangul": "오써 → 어서 써!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        2
+      ],
+      "example": "She is the author of this novel.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "004_author_∞₧æΩ░Ç.png",
+          "newImage": "assets/generated/package_20261120_134329_781832.png"
+        }
+      ],
+      "meaning": "작가",
+      "mnemonic": "출판사 편집자가 마감 직전 작가에게 원고를 가리키며 “어서 써!”라고 재촉한다. 어서 써 → author가 들리면서 글을 쓰는 작가가 떠오른다.",
+      "sceneImage": "assets/generated/package_20261120_134329_781832.png",
+      "stressMark": "[au]thor",
+      "excelImport": {
+        "footer": "마감에 쫓긴 작가가 서둘러 원고를 쓴다.",
+        "dialogue": "작가님, 어서 써!",
+        "sourceRow": 5,
+        "stressMark": "[au]thor",
+        "packageImport": true
+      },
+      "sceneSpeech": "작가님, 어서 써!",
+      "translation": "그녀는 이 소설의 작가다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134329_781832.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-4",
+      "ipa": "/tʃɪl/",
+      "pos": "미확인",
+      "word": "chill",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 바쁜 하루를 끝내고 집에서 편하게 쉰다. · 강세는 엑셀 값 사용",
+      "scene": "저녁 거실. 편한 옷을 입은 20대 여성이 소파에 기대 리모컨을 들고 느긋하게 쉬고 있다. 옆에는 간단한 간식과 담요가 있다.",
+      "hangul": "칠 → 쉴래?",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        5
+      ],
+      "example": "Let’s chill at home tonight.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "005_chill_∞ë¼δïñ.png",
+          "newImage": "assets/generated/package_20261120_134330_155357.png"
+        }
+      ],
+      "meaning": "쉬다",
+      "mnemonic": "퇴근한 친구가 소파에 털썩 누우며 “오늘은 그냥 쉴래!”라고 한다. 쉴래 → chill 소리가 연결되고, 편하게 쉬는 모습으로 뜻을 기억한다.",
+      "sceneImage": "assets/generated/package_20261120_134330_155357.png",
+      "stressMark": "[chill]",
+      "excelImport": {
+        "footer": "바쁜 하루를 끝내고 집에서 편하게 쉰다.",
+        "dialogue": "오늘은 그냥 쉴래!",
+        "sourceRow": 6,
+        "stressMark": "[chill]",
+        "packageImport": true
+      },
+      "sceneSpeech": "오늘은 그냥 쉴래!",
+      "translation": "오늘 밤은 집에서 편하게 쉬자.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134330_155357.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-5",
+      "ipa": "/ˈtʃɪli/",
+      "pos": "미확인",
+      "word": "chilly",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 아침 기온이 낮아 옷깃을 여밀 만큼 쌀쌀하다. · 강세는 엑셀 값 사용",
+      "scene": "맑은 가을 아침 버스정류장. 세련된 직장인 여성이 얇은 재킷 깃을 여미며 휴대폰의 7℃ 표시를 본다.",
+      "hangul": "칠리 → 7이네? 쌀쌀하네!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "It’s chilly this morning.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "006_chilly_∞îÇ∞îÇφò£.png",
+          "newImage": "assets/generated/package_20261120_134330_722098.png"
+        }
+      ],
+      "meaning": "쌀쌀한",
+      "mnemonic": "아침에 밖으로 나온 여성이 휴대폰 기온을 보고 “7이네? 쌀쌀하네!”라고 말하며 재킷을 여민다. 칠이네 → chilly가 연결된다.",
+      "sceneImage": "assets/generated/package_20261120_134330_722098.png",
+      "stressMark": "[chil]ly",
+      "excelImport": {
+        "footer": "아침 기온이 낮아 옷깃을 여밀 만큼 쌀쌀하다.",
+        "dialogue": "7이네? 쌀쌀하네!",
+        "sourceRow": 7,
+        "stressMark": "[chil]ly",
+        "packageImport": true
+      },
+      "sceneSpeech": "7이네? 쌀쌀하네!",
+      "translation": "오늘 아침은 쌀쌀하다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134330_722098.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-6",
+      "ipa": "/kənˈsiːt/",
+      "pos": "미확인",
+      "word": "conceit",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 자신을 지나치게 높게 평가하는 자만심에 빠져 있다. · 강세는 엑셀 값 사용",
+      "scene": "고급 의류 매장 거울 앞. 잘 차려입은 남성이 자신의 모습을 보며 만족스럽게 턱을 들고 있고, 뒤의 친구는 어이없는 표정을 짓는다.",
+      "hangul": "큰소리 치는 마음",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        3,
+        7
+      ],
+      "example": "His conceit annoyed everyone.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "kind": "content-package-import",
+          "filename": "007_conceit_∞₧Éδºî∞ï¼.png",
+          "newImage": "assets/generated/package_20261120_134331_341655.png"
+        }
+      ],
+      "meaning": "자만심",
+      "mnemonic": "거울을 보며 스스로 감탄하는 사람이 “나 정도면 최고지!”라고 큰소리 칠 마음이 가득하다. 그 속마음이 conceit = 자만심이다.",
+      "sceneImage": "assets/generated/package_20261120_134331_341655.png",
+      "stressMark": "con[ceit]",
+      "excelImport": {
+        "footer": "자신을 지나치게 높게 평가하는 자만심에 빠져 있다.",
+        "dialogue": "나 정도면 최고지!",
+        "sourceRow": 8,
+        "stressMark": "con[ceit]",
+        "packageImport": true
+      },
+      "sceneSpeech": "나 정도면 최고지!",
+      "translation": "그의 자만심은 모두를 짜증 나게 했다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.458Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134331_341655.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-7",
+      "ipa": "/kənˈsiːtɪd/",
+      "pos": "미확인",
+      "word": "conceited",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 자신의 능력을 지나치게 믿으며 잘난 체한다. · 강세는 엑셀 값 사용",
+      "scene": "회사 시상식 후. 정장을 입은 젊은 남성이 트로피를 들고 턱을 치켜세워 자랑하고, 주변 동료들은 부담스러운 표정을 짓는다.",
+      "hangul": "큰소리 치듯!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        3,
+        7
+      ],
+      "example": "He is too conceited about his success.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.459Z",
+          "kind": "content-package-import",
+          "filename": "008_conceited_∞₧Éδºîφòÿδèö.png",
+          "newImage": "assets/generated/package_20261120_134331_920805.png"
+        }
+      ],
+      "meaning": "자만하는",
+      "mnemonic": "상을 하나 받은 사람이 사람들 앞에서 가슴을 펴고 큰소리 치듯 “내가 역시 최고지!”라고 자랑한다. 큰소리 치듯 → conceited의 소리와 자만하는 태도가 연결된다.",
+      "sceneImage": "assets/generated/package_20261120_134331_920805.png",
+      "stressMark": "con[ceit]ed",
+      "excelImport": {
+        "footer": "자신의 능력을 지나치게 믿으며 잘난 체한다.",
+        "dialogue": "내가 역시 최고지!",
+        "sourceRow": 9,
+        "stressMark": "con[ceit]ed",
+        "packageImport": true
+      },
+      "sceneSpeech": "내가 역시 최고지!",
+      "translation": "그는 자신의 성공을 너무 자랑스러워하며 잘난 체한다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.459Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134331_920805.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-8",
+      "ipa": "/ˈtɪkəl/",
+      "pos": "미확인",
+      "word": "tickle",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 작은 티끌 하나가 코끝을 간지럽힌다. · 강세는 엑셀 값 사용",
+      "scene": "햇살 드는 방. 책을 정리하던 여성이 코끝에 붙은 작은 먼지 때문에 코를 움찔하며 재채기 직전 표정을 짓는다.",
+      "hangul": "티끌 → 티끌이 간질간질!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "The feather tickled her nose.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.459Z",
+          "kind": "content-package-import",
+          "filename": "009_tickle_Ω░ä∞ºÇδƒ╜φ₧êδïñ.png",
+          "newImage": "assets/generated/package_20261120_134332_414920.png"
+        }
+      ],
+      "meaning": "간지럽히다",
+      "mnemonic": "작은 티끌 하나가 코끝에 붙자 사람이 얼굴을 찡그리며 “티끌이 간질간질해!”라고 한다. 티끌 → tickle → 간지럽히다가 자연스럽게 연결된다.",
+      "sceneImage": "assets/generated/package_20261120_134332_414920.png",
+      "stressMark": "[tick]le",
+      "excelImport": {
+        "footer": "작은 티끌 하나가 코끝을 간지럽힌다.",
+        "dialogue": "티끌이 간질간질해!",
+        "sourceRow": 10,
+        "stressMark": "[tick]le",
+        "packageImport": true
+      },
+      "sceneSpeech": "티끌이 간질간질해!",
+      "translation": "깃털이 그녀의 코를 간지럽혔다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.459Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134332_414920.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-1795182213457-9",
+      "ipa": "/ˈvɪktɪm/",
+      "pos": "미확인",
+      "word": "victim",
+      "flags": [],
+      "image": "",
+      "notes": "패키지 ZIP 등록 · 하단 설명: 사기 피해를 당한 사람이 경찰에 도움을 요청한다. · 강세는 엑셀 값 사용",
+      "scene": "경찰서 상담실. 40대 여성이 계약서와 송금내역을 경찰관에게 보여주며 피해 사실을 설명한다. 경찰관은 진지하게 메모한다.",
+      "hangul": "빅팀 → 빚 땜에…",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "The victim reported the crime to the police.",
+      "history": [
+        {
+          "date": "2026-11-20T13:43:33.459Z",
+          "kind": "content-package-import",
+          "filename": "010_victim_φö╝φò┤∞₧É.png",
+          "newImage": "assets/generated/package_20261120_134332_989612.png"
+        }
+      ],
+      "meaning": "피해자",
+      "mnemonic": "사기 피해를 입은 사람이 경찰서에서 서류를 보여주며 “빚 땜에 내가 피해자가 됐어요…”라고 말한다. 빚 땜 → victim 소리를 연결해 피해자를 기억한다.",
+      "sceneImage": "assets/generated/package_20261120_134332_989612.png",
+      "stressMark": "[vic]tim",
+      "excelImport": {
+        "footer": "사기 피해를 당한 사람이 경찰에 도움을 요청한다.",
+        "dialogue": "빚 땜에 피해자가 됐어요…",
+        "sourceRow": 11,
+        "stressMark": "[vic]tim",
+        "packageImport": true
+      },
+      "sceneSpeech": "빚 땜에 피해자가 됐어요…",
+      "translation": "피해자는 경찰에 범죄 피해를 신고했다.",
+      "imageChecked": true,
+      "sourceChecked": false,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-20T13:43:33.459Z",
+          "mode": "clean",
+          "path": "assets/generated/package_20261120_134332_989612.png",
+          "source": "검증 완료 콘텐츠 패키지 ZIP",
+          "imageReview": {
+            "method": "administrator-reviewed-package",
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-0",
+      "ipa": "kɔːr",
+      "pos": "명사",
+      "word": "core",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 2행 · 하단 설명: 사과의 한가운데 씨가 있는 속을 발견했다. · 추가 말풍선: “사과 코어가 여기 있네!” · 품사/강세 사전 대조 필요",
+      "scene": "밝은 주방, 반으로 자른 사과를 손에 든 학생이 씨가 모여 있는 중심부를 가리킨다. 사과의 단면이 크게 보인다.",
+      "hangul": "코어",
+      "rework": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "published",
+      "stress": [
+        0,
+        4
+      ],
+      "example": "Remove the core of the apple.",
+      "history": [
+        {
+          "date": "2026-11-18T02:04:34.990Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/core_20261118_020430_671854.png",
+          "reviewPassed": true
+        },
+        {
+          "date": "2026-11-18T09:32:53.129Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/core_20261118_020430_671854.png",
+          "qualityScore": 0,
+          "previousFlags": [],
+          "previousRework": null,
+          "qualityWarnings": [
+            "AI 품질평가 미실시",
+            "품질평가 0점 (권장 85점 미만)"
+          ]
+        },
+        {
+          "date": "2026-11-18T09:32:53.129Z",
+          "kind": "student-published",
+          "image": "assets/generated/core_20261118_020430_671854.png"
+        }
+      ],
+      "meaning": "속",
+      "mnemonic": "사과를 반으로 자르자 가운데 씨 부분을 가리키며 “코어가 여기 있네!”라고 말한다.",
+      "sceneImage": "assets/generated/core_20261118_020430_671854.png",
+      "excelImport": {
+        "footer": "사과의 한가운데 씨가 있는 속을 발견했다.",
+        "dialogue": "“사과 코어가 여기 있네!”",
+        "sourceRow": 2
+      },
+      "sceneSpeech": "사과 코어가 여기 있네!",
+      "translation": "사과의 속 부분을 제거하세요.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-18T02:04:34.989Z",
+          "mode": "clean",
+          "path": "assets/generated/core_20261118_020430_671854.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-1",
+      "ipa": "kɔːr",
+      "pos": "미확인",
+      "word": "core",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 3행 · 하단 설명: 몸의 중심인 코어 근육이 운동의 핵심이다. · 추가 말풍선: “코어가 핵심이지!” · 품사/강세 사전 대조 필요",
+      "scene": "헬스장에서 운동복 차림의 트레이너가 자신의 복부를 가리키며 초보 회원에게 설명한다.",
+      "hangul": "코어",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Trust is at the core of a strong relationship.",
+      "history": [
+        {
+          "date": "2026-11-18T09:32:12.535Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/core_20261118_093205_569850.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "핵심",
+      "mnemonic": "헬스장에서 트레이너가 복근을 가리키며 “코어가 핵심이야!”라고 강조한다.",
+      "sceneImage": "assets/generated/core_20261118_093205_569850.png",
+      "excelImport": {
+        "footer": "몸의 중심인 코어 근육이 운동의 핵심이다.",
+        "dialogue": "“코어가 핵심이지!”",
+        "sourceRow": 3
+      },
+      "sceneSpeech": "코어가 핵심이지!",
+      "translation": "신뢰는 굳건한 관계의 핵심이다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "visualChecks": {
+            "speechMatch": true,
+            "noExcessDecoration": true,
+            "distinctiveCharacter": true
+          },
+          "retryFeedback": "말풍선 크기와 글씨가 충분히 크고 명확하며, 대사도 기대 핵심 대사와 일치합니다. 트레이너가 복근을 가리키는 행동도 적절합니다. 다음 이미지도 이 수준으로 제작해 주세요.",
+          "manualReviewRequired": false
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-18T09:32:12.535Z",
+          "mode": "clean",
+          "path": "assets/generated/core_20261118_093205_569850.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "visualChecks": {
+              "speechMatch": true,
+              "noExcessDecoration": true,
+              "distinctiveCharacter": true
+            },
+            "retryFeedback": "말풍선 크기와 글씨가 충분히 크고 명확하며, 대사도 기대 핵심 대사와 일치합니다. 트레이너가 복근을 가리키는 행동도 적절합니다. 다음 이미지도 이 수준으로 제작해 주세요.",
+            "manualReviewRequired": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-2",
+      "ipa": "kɔːr",
+      "pos": "미확인",
+      "word": "core",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 4행 · 하단 설명: 몸의 중심을 지탱하는 코어 근육에 힘을 준다. · 추가 말풍선: “코어에 힘줘!” · 품사/강세 사전 대조 필요",
+      "scene": "운동실에서 학생이 플랭크 자세로 버티고 있다. 코치가 복부를 가리키며 자세를 지도한다.",
+      "hangul": "코어",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Strong core muscles improve balance.",
+      "history": [
+        {
+          "date": "2026-11-18T09:45:43.282Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/core_20261118_094537_929893.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "코어 근육",
+      "mnemonic": "플랭크를 하다 몸이 흔들리는 친구에게 코치가 “코어에 힘줘!”라고 외친다.",
+      "sceneImage": "assets/generated/core_20261118_094537_929893.png",
+      "excelImport": {
+        "footer": "몸의 중심을 지탱하는 코어 근육에 힘을 준다.",
+        "dialogue": "“코어에 힘줘!”",
+        "sourceRow": 4
+      },
+      "sceneSpeech": "코어에 힘줘!",
+      "translation": "튼튼한 코어 근육은 균형 감각을 향상한다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "visualChecks": {
+            "speechMatch": true,
+            "noExcessDecoration": true,
+            "distinctiveCharacter": true
+          },
+          "retryFeedback": "없음",
+          "manualReviewRequired": false
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-18T09:45:43.282Z",
+          "mode": "clean",
+          "path": "assets/generated/core_20261118_094537_929893.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "visualChecks": {
+              "speechMatch": true,
+              "noExcessDecoration": true,
+              "distinctiveCharacter": true
+            },
+            "retryFeedback": "없음",
+            "manualReviewRequired": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-3",
+      "ipa": "kənˈtæmɪneɪt",
+      "pos": "미확인",
+      "word": "contaminate",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 5행 · 하단 설명: 미네랄인 줄 알았던 폐수가 깨끗한 물을 오염시킨다. · 추가 말풍선: “큰 통에 미네랄 넣었어?” / “아니! 그거 폐수야!” · 품사/강세 사전 대조 필요",
+      "scene": "식품 공장에서 직원이 커다란 물통에 검은 폐수를 붓는 순간, 다른 직원이 손을 뻗어 말린다.",
+      "hangul": "컨태미네이트 → 큰 통에 미네랄?",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Chemicals can contaminate drinking water.",
+      "history": [
+        {
+          "date": "2026-11-18T09:46:22.924Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/contaminate_20261118_094617_670201.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "오염시키다",
+      "mnemonic": "공장에서 직원이 큰 통에 액체를 붓자 동료가 “미네랄이 아니라 폐수잖아!”라며 달려온다.",
+      "sceneImage": "assets/generated/contaminate_20261118_094617_670201.png",
+      "excelImport": {
+        "footer": "미네랄인 줄 알았던 폐수가 깨끗한 물을 오염시킨다.",
+        "dialogue": "“큰 통에 미네랄 넣었어?” / “아니! 그거 폐수야!”",
+        "sourceRow": 5
+      },
+      "sceneSpeech": "큰 통에 미네랄 넣었어?",
+      "translation": "화학물질은 식수를 오염시킬 수 있다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "visualChecks": {
+            "speechMatch": true,
+            "noExcessDecoration": true,
+            "distinctiveCharacter": true
+          },
+          "retryFeedback": "말풍선 크기와 글씨가 충분히 크고 명확하며, 대사도 기대 핵심 대사와 일치합니다. 장면의 행동이 단어 뜻을 잘 보여주고 있습니다. 다음 이미지도 이와 같은 구성을 유지하세요.",
+          "manualReviewRequired": false
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-18T09:46:22.924Z",
+          "mode": "clean",
+          "path": "assets/generated/contaminate_20261118_094617_670201.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "visualChecks": {
+              "speechMatch": true,
+              "noExcessDecoration": true,
+              "distinctiveCharacter": true
+            },
+            "retryFeedback": "말풍선 크기와 글씨가 충분히 크고 명확하며, 대사도 기대 핵심 대사와 일치합니다. 장면의 행동이 단어 뜻을 잘 보여주고 있습니다. 다음 이미지도 이와 같은 구성을 유지하세요.",
+            "manualReviewRequired": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-4",
+      "ipa": "kənˈtæmɪneɪt",
+      "pos": "미확인",
+      "word": "contaminate",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 6행 · 하단 설명: 작은 불순물이 전체 실험 결과에 나쁜 영향을 준다. · 추가 말풍선: “한 방울이 전부 바꾸잖아!” · 품사/강세 사전 대조 필요",
+      "scene": "실험실에서 큰 투명 물통에 검은 잉크 한 방울이 퍼지고, 연구원이 오염된 실험 결과를 보며 난감해한다.",
+      "hangul": "컨태미네이트 → 큰 통에 미네랄?",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Personal bias can contaminate research results.",
+      "history": [
+        {
+          "date": "2026-11-18T09:47:08.622Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/contaminate_20261118_094658_503348.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "영향을 주다 (부정적)",
+      "mnemonic": "큰 통의 깨끗한 물에 검은 잉크 한 방울이 떨어져 퍼지자 연구원이 “이것 때문에 결과까지 달라지겠어!”라고 외친다.",
+      "sceneImage": "assets/generated/contaminate_20261118_094658_503348.png",
+      "excelImport": {
+        "footer": "작은 불순물이 전체 실험 결과에 나쁜 영향을 준다.",
+        "dialogue": "“한 방울이 전부 바꾸잖아!”",
+        "sourceRow": 6
+      },
+      "sceneSpeech": "한 방울이 전부 바꾸잖아!",
+      "translation": "개인적인 편견은 연구 결과에 부정적인 영향을 줄 수 있다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "visualChecks": {
+            "speechMatch": true,
+            "noExcessDecoration": true,
+            "distinctiveCharacter": true
+          },
+          "retryFeedback": "말풍선 크기와 글씨가 충분히 크고 명확하며, 대사도 기대 핵심 대사와 일치합니다. 장면의 행동과 배경이 단어 뜻과 연상문장을 잘 표현하고 있습니다. 다음 이미지도 이 수준을 유지해 주세요.",
+          "manualReviewRequired": false
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-18T09:47:08.622Z",
+          "mode": "clean",
+          "path": "assets/generated/contaminate_20261118_094658_503348.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "visualChecks": {
+              "speechMatch": true,
+              "noExcessDecoration": true,
+              "distinctiveCharacter": true
+            },
+            "retryFeedback": "말풍선 크기와 글씨가 충분히 크고 명확하며, 대사도 기대 핵심 대사와 일치합니다. 장면의 행동과 배경이 단어 뜻과 연상문장을 잘 표현하고 있습니다. 다음 이미지도 이 수준을 유지해 주세요.",
+            "manualReviewRequired": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-5",
+      "ipa": "kənˌtæmɪˈneɪʃən",
+      "pos": "명사",
+      "word": "contamination",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 7행 · 하단 설명: 물통의 오염물질이 손까지 묻어 오염이 퍼졌다. · 추가 말풍선: “미네랄인 줄 알았는데…” / “내 손까지 오염됐어!” · 품사/강세 사전 대조 필요",
+      "scene": "공장 검사실에서 직원이 검은 물질이 묻은 손바닥을 보고 놀란다. 뒤에는 탁해진 대형 물통이 보인다.",
+      "hangul": "컨태미네이션 → 큰 통에 미네랄? 내 손!",
+      "rework": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        7,
+        9
+      ],
+      "example": "Water contamination is a serious problem.",
+      "history": [
+        {
+          "date": "2026-11-18T09:56:52.736Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-18T09:57:03.507Z",
+          "kind": "rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-18T09:57:11.609Z",
+          "kind": "rework-start",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-18T09:57:41.526Z",
+          "kind": "rework-start",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-19T13:53:15.983Z",
+          "kind": "auto-saved-before-image",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-19T13:53:17.613Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T13:53:51.079Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/contamination_20261119_135346_159171.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": ""
+        }
+      ],
+      "meaning": "오염",
+      "mnemonic": "큰 물통에 미네랄이 든 줄 알고 손을 넣은 직원이 검은 오염물질이 묻은 손을 보며 깜짝 놀란다.",
+      "evaluation": null,
+      "sceneImage": "assets/generated/contamination_20261119_135346_159171.png",
+      "stressMark": "contami[na]tion",
+      "excelImport": {
+        "footer": "물통의 오염물질이 손까지 묻어 오염이 퍼졌다.",
+        "dialogue": "“미네랄인 줄 알았는데…” / “내 손까지 오염됐어!”",
+        "sourceRow": 7,
+        "stressMark": "contami[na]tion"
+      },
+      "sceneSpeech": "미네랄인 줄 알았는데…",
+      "translation": "수질 오염은 심각한 문제다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        }
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T13:53:51.078Z",
+          "mode": "clean",
+          "path": "assets/generated/contamination_20261119_135346_159171.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-6",
+      "ipa": "ˈtɔːrtʃər",
+      "pos": "명사",
+      "word": "torture",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 8행 · 하단 설명: 반복되는 고문에 죄수가 그만하라고 애원한다. · 추가 말풍선: “또 쳐?” / “제발 그만해!” · 품사/강세 사전 대조 필요",
+      "scene": "어두운 감옥의 심문실, 겁먹은 죄수가 의자에 앉아 있고 심문관이 매를 들고 위협한다. 피나 상처 표현은 없다. 말풍선 꼬리는 죄수를 향하게 한다. 죄수가 \"또 쳐?\"말하는 장면",
+      "hangul": "토처 → 또 쳐?",
+      "rework": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "published",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "The prisoners were subjected to torture.",
+      "history": [
+        {
+          "date": "2026-11-19T14:30:27.768Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/torture_20261119_143023_331191.png",
+          "reviewPassed": true
+        },
+        {
+          "date": "2026-11-19T15:23:52.419Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:23:53.507Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:25:19.703Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/torture_20261119_152513_399615.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/torture_20261119_143023_331191.png"
+        },
+        {
+          "date": "2026-11-19T15:28:01.884Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:28:03.526Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:28:35.818Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/torture_20261119_152831_595928.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/torture_20261119_143023_331191.png"
+        },
+        {
+          "date": "2026-11-19T15:28:52.227Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/torture_20261119_152831_595928.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/torture_20261119_143023_331191.png"
+        },
+        {
+          "date": "2026-11-19T15:31:19.297Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/torture_20261119_152831_595928.png",
+          "qualityScore": 0,
+          "previousFlags": [],
+          "previousRework": null,
+          "qualityWarnings": [
+            "AI 품질평가 미실시",
+            "품질평가 0점 (권장 85점 미만)"
+          ]
+        },
+        {
+          "date": "2026-11-19T15:31:19.297Z",
+          "kind": "student-published",
+          "image": "assets/generated/torture_20261119_152831_595928.png"
+        }
+      ],
+      "meaning": "고문",
+      "mnemonic": "감옥에서 심문관이 또 매를 들자 죄수가 겁에 질려 “또 쳐? 제발 그만해!”라고 외친다.",
+      "sceneImage": "assets/generated/torture_20261119_152831_595928.png",
+      "stressMark": "[tor]ture",
+      "excelImport": {
+        "footer": "반복되는 고문에 죄수가 그만하라고 애원한다.",
+        "dialogue": "“또 쳐?” / “제발 그만해!”",
+        "sourceRow": 8,
+        "stressMark": "[tor]ture"
+      },
+      "sceneSpeech": "또 쳐?",
+      "translation": "죄수들은 고문을 당했다.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 98,
+          "issues": [
+            "심문관의 매가 너무 작아 보일 수 있어 조금 더 강조하면 좋음"
+          ],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 23,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": "심문관이 들고 있는 매를 조금 더 크고 명확하게 그려서 위협감을 강화하고, 죄수의 말풍선 크기를 현재 수준 이상으로 유지해 가독성을 확보하세요."
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:30:27.768Z",
+          "mode": "clean",
+          "path": "assets/generated/torture_20261119_143023_331191.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        },
+        {
+          "date": "2026-11-19T15:25:19.703Z",
+          "mode": "clean",
+          "path": "assets/generated/torture_20261119_152513_399615.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": "말풍선 꼬리가 죄수를 향하고 있고, 대사가 크고 굵으며 명확합니다. 장면 구도와 표정이 단어 뜻과 연상문장을 잘 표현하고 있습니다. 다음 이미지도 이 수준으로 제작해 주세요."
+          }
+        },
+        {
+          "date": "2026-11-19T15:28:35.818Z",
+          "mode": "clean",
+          "path": "assets/generated/torture_20261119_152831_595928.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "reviewedAt": "2026-11-19T15:28:52.227Z",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 98,
+            "issues": [
+              "심문관의 매가 너무 작아 보일 수 있어 조금 더 강조하면 좋음"
+            ],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 23,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": "심문관이 들고 있는 매를 조금 더 크고 명확하게 그려서 위협감을 강화하고, 죄수의 말풍선 크기를 현재 수준 이상으로 유지해 가독성을 확보하세요."
+          },
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-7",
+      "ipa": "ˈtɔːrtʃər",
+      "pos": "미확인",
+      "word": "torture",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 9행 · 하단 설명: 밤새 계속되는 소음이 잠 못 드는 사람을 괴롭힌다. · 추가 말풍선: “또 쳐? 잠 좀 자자!” · 품사/강세 사전 대조 필요",
+      "scene": "한밤중 아파트 침실에서 피곤한 남자가 베개로 귀를 막고 있다. 벽 너머로 반복되는 망치 소리 효과가 표현된다.",
+      "hangul": "토처 → 또 쳐?",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "The constant noise tortured him.",
+      "history": [
+        {
+          "date": "2026-11-19T14:31:01.428Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/torture_20261119_143057_506710.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "괴롭히다",
+      "mnemonic": "옆집에서 밤새 벽을 두드리자 잠 못 든 남자가 “또 쳐? 소리 때문에 미치겠네!”라고 외친다.",
+      "sceneImage": "assets/generated/torture_20261119_143057_506710.png",
+      "excelImport": {
+        "footer": "밤새 계속되는 소음이 잠 못 드는 사람을 괴롭힌다.",
+        "dialogue": "“또 쳐? 잠 좀 자자!”",
+        "sourceRow": 9
+      },
+      "sceneSpeech": "또 쳐? 잠 좀 자자!",
+      "translation": "끊임없는 소음이 그를 괴롭혔다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 98,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 23,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": "말풍선 크기와 글씨 크기 모두 충분히 크고 명확합니다. 장면과 대사도 단어 뜻과 연상문장에 부합합니다. 다만, 망치 소리 효과 글자가 조금 더 크거나 강조되면 소음이 더 잘 느껴질 수 있습니다."
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:31:01.428Z",
+          "mode": "clean",
+          "path": "assets/generated/torture_20261119_143057_506710.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 98,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 23,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": "말풍선 크기와 글씨 크기 모두 충분히 크고 명확합니다. 장면과 대사도 단어 뜻과 연상문장에 부합합니다. 다만, 망치 소리 효과 글자가 조금 더 크거나 강조되면 소음이 더 잘 느껴질 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-8",
+      "ipa": "dʒɜːrm",
+      "pos": "미확인",
+      "word": "germ",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 10행 · 하단 설명: 점처럼 작게 보이는 손의 세균을 발견했다. · 추가 말풍선: “이 점들이 다 뭐야?” / “전부 세균이야!” · 품사/강세 사전 대조 필요",
+      "scene": "학교 과학실에서 학생이 현미경을 들여다보고 놀란다. 옆 확대 화면에 피부 위의 작은 세균들이 보인다.",
+      "hangul": "저엄 → 점처럼 작은 균",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Washing your hands helps prevent the spread of germs.",
+      "history": [
+        {
+          "date": "2026-11-19T14:31:37.007Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/germ_20261119_143133_096685.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "세균",
+      "mnemonic": "현미경 속 손에 작은 점들이 가득 보이자 아이가 “이 점들이 전부 세균이라고?”라며 놀란다.",
+      "sceneImage": "assets/generated/germ_20261119_143133_096685.png",
+      "excelImport": {
+        "footer": "점처럼 작게 보이는 손의 세균을 발견했다.",
+        "dialogue": "“이 점들이 다 뭐야?” / “전부 세균이야!”",
+        "sourceRow": 10
+      },
+      "sceneSpeech": "이 점들이 다 뭐야?",
+      "translation": "손을 씻으면 세균이 퍼지는 것을 막는 데 도움이 된다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:31:37.007Z",
+          "mode": "clean",
+          "path": "assets/generated/germ_20261119_143133_096685.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-9",
+      "ipa": "ˈmeʒər",
+      "pos": "미확인",
+      "word": "measure",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 11행 · 하단 설명: 줄자 끝을 고정하고 식탁의 길이를 잰다. · 추가 말풍선: “줄자 끝 좀 매 줘!” / “이제 길이 재 봐!” · 품사/강세 사전 대조 필요",
+      "scene": "가구점에서 한 사람이 긴 식탁의 끝에 줄자를 고정하고 다른 사람이 길이를 측정한다.",
+      "hangul": "메저 → 매 줘",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Please measure the length of the table.",
+      "history": [
+        {
+          "date": "2026-11-19T14:32:12.393Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/measure_20261119_143209_038438.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "재다",
+      "mnemonic": "가구점에서 식탁 길이를 재려는 남자가 친구에게 줄자를 건네며 “끝 좀 매 줘!”라고 부탁한다.",
+      "sceneImage": "assets/generated/measure_20261119_143209_038438.png",
+      "excelImport": {
+        "footer": "줄자 끝을 고정하고 식탁의 길이를 잰다.",
+        "dialogue": "“줄자 끝 좀 매 줘!” / “이제 길이 재 봐!”",
+        "sourceRow": 11
+      },
+      "sceneSpeech": "줄자 끝 좀 매 줘!",
+      "translation": "탁자의 길이를 재 주세요.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:32:12.393Z",
+          "mode": "clean",
+          "path": "assets/generated/measure_20261119_143209_038438.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-10",
+      "ipa": "ˈmeʒər",
+      "pos": "미확인",
+      "word": "measure",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 12행 · 하단 설명: 사고를 막기 위해 안전벨트를 매는 조치를 취한다. · 추가 말풍선: “안전벨트 매 줘!” / “안전 조치부터!” · 품사/강세 사전 대조 필요",
+      "scene": "학교 시설 공사 현장에서 안전관리자가 작업자의 안전벨트를 확인하고, 다른 직원은 안전 점검표를 들고 있다.",
+      "hangul": "메저 → 매 줘",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "The school introduced new safety measures.",
+      "history": [
+        {
+          "date": "2026-11-19T14:32:50.364Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/measure_20261119_143246_637333.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "조치",
+      "mnemonic": "공사장에서 관리자가 “안전벨트 매 줘! 사고 나기 전에 조치해야지!”라고 지시한다.",
+      "sceneImage": "assets/generated/measure_20261119_143246_637333.png",
+      "excelImport": {
+        "footer": "사고를 막기 위해 안전벨트를 매는 조치를 취한다.",
+        "dialogue": "“안전벨트 매 줘!” / “안전 조치부터!”",
+        "sourceRow": 12
+      },
+      "sceneSpeech": "안전벨트 매 줘!",
+      "translation": "학교는 새로운 안전 조치를 도입했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:32:50.364Z",
+          "mode": "clean",
+          "path": "assets/generated/measure_20261119_143246_637333.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-11",
+      "ipa": "ˈmeʒərəbl",
+      "pos": "형용사",
+      "word": "measurable",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 13행 · 하단 설명: 원피스 뒤 리본을 매며 옷 치수를 확인한다. · 추가 말풍선: “리본이 매져, 러블리해!” / “이제 치수도 잘 맞네!” · 품사/강세 사전 대조 필요",
+      "scene": "밝은 집 안 드레스룸에서 원피스를 입은 엄마가 등을 돌리고 딸에게 뒤 리본을 보여 준다. 딸은 리본을 묶어 주고 엄마는 옆의 치수 표시가 있는 거울을 본다.",
+      "hangul": "메저러블 → 매 져, 러블리",
+      "rework": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "published",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "We need measurable goals to track our progress.",
+      "history": [
+        {
+          "date": "2026-11-19T14:34:19.189Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/measurable_20261119_143414_499946.png",
+          "reviewPassed": true
+        },
+        {
+          "date": "2026-11-19T14:50:33.551Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T14:50:39.812Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T14:51:13.256Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/measurable_20261119_145109_721765.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/measurable_20261119_143414_499946.png"
+        },
+        {
+          "date": "2026-11-19T15:01:37.228Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:01:38.636Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:02:10.656Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/measurable_20261119_150206_503672.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/measurable_20261119_143414_499946.png"
+        },
+        {
+          "date": "2026-11-19T15:04:24.628Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/measurable_20261119_150206_503672.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/measurable_20261119_143414_499946.png"
+        },
+        {
+          "date": "2026-11-19T15:04:43.195Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/measurable_20261119_150206_503672.png",
+          "qualityScore": 0,
+          "previousFlags": [],
+          "previousRework": null,
+          "qualityWarnings": [
+            "AI 품질평가 미실시",
+            "품질평가 0점 (권장 85점 미만)"
+          ]
+        },
+        {
+          "date": "2026-11-19T15:04:43.195Z",
+          "kind": "student-published",
+          "image": "assets/generated/measurable_20261119_150206_503672.png"
+        },
+        {
+          "date": "2026-11-19T15:22:37.357Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/measurable_20261119_145109_721765.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-19T15:22:45.689Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/measurable_20261119_143414_499946.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        }
+      ],
+      "meaning": "잴 수 있는",
+      "mnemonic": "딸이 엄마 원피스 뒤 리본을 매며 “리본이 매져, 러블리해 엄마!”라고 말한다. 딸이 리본을 묶어 주자 엄마가 옷 치수를 확인한다.",
+      "sceneImage": "assets/generated/measurable_20261119_150206_503672.png",
+      "stressMark": "[mea]surable",
+      "excelImport": {
+        "footer": "원피스 뒤 리본을 매며 옷 치수를 확인한다.",
+        "dialogue": "“리본 좀 매 줘, 러블리!” / “이제 치수도 잘 맞네!”",
+        "sourceRow": 13,
+        "stressMark": "[mea]surable"
+      },
+      "sceneSpeech": "리본이 매져, 러블리해 엄마!",
+      "translation": "진행 상황을 확인하려면 측정 가능한 목표가 필요하다.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 98,
+          "issues": [
+            "거울 옆 치수 표시가 명확히 보이나 숫자가 너무 작아 320px 모바일에서 인식이 어려울 수 있음"
+          ],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 23,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": "거울 옆 치수 표시 숫자를 조금 더 크고 선명하게 하여 모바일에서도 쉽게 인식되도록 개선하세요."
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T15:02:10.656Z",
+          "mode": "clean",
+          "path": "assets/generated/measurable_20261119_150206_503672.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "reviewedAt": "2026-11-19T15:04:24.628Z",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 98,
+            "issues": [
+              "거울 옆 치수 표시가 명확히 보이나 숫자가 너무 작아 320px 모바일에서 인식이 어려울 수 있음"
+            ],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 23,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": "거울 옆 치수 표시 숫자를 조금 더 크고 선명하게 하여 모바일에서도 쉽게 인식되도록 개선하세요."
+          },
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/generated/measurable_20261119_145109_721765.png",
+        "assets/generated/measurable_20261119_143414_499946.png"
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-12",
+      "ipa": "ʌnˈmeʒərəbl",
+      "pos": "형용사",
+      "word": "unmeasurable",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 14행 · 하단 설명: 계속 움직이는 러블리의 몸길이를 잴 수 없다. · 추가 말풍선: “안 매져, 러블리!” / “가만히 좀 있어!” · 품사/강세 사전 대조 필요",
+      "scene": "밝은 집 안에서 어린아이가 엄마에게 “엄마, 나 얼마나 사랑해?”라고 묻는다. 엄마는 줄자를 길게 펼쳐 들고 아이를 바라보며 다정하게 웃으며 \"줄자로 안 재져! 끝이 없거든!\" 말한다. 줄자로도 잴 수 없을 만큼 큰 사랑을 표현하는 따뜻하고 유쾌한 장면으로, unmeasurable의 ‘측정할 수 없는, 헤아릴 수 없는’ 의미가 직관적으로 느껴지게 한다.",
+      "hangul": "언메저러블 → 안 매져, 러블리",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "Her love for her children is unmeasurable.",
+      "history": [
+        {
+          "date": "2026-11-19T14:35:47.597Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/unmeasurable_20261119_143543_559136.png",
+          "reviewPassed": true
+        },
+        {
+          "date": "2026-11-19T15:41:55.934Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:41:57.846Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:42:29.229Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/unmeasurable_20261119_154224_814915.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/unmeasurable_20261119_143543_559136.png"
+        },
+        {
+          "date": "2026-11-19T15:44:08.603Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:44:12.758Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:44:43.216Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/unmeasurable_20261119_154437_854767.png",
+          "previousMode": "clean",
+          "reviewPassed": false,
+          "previousSceneImage": "assets/generated/unmeasurable_20261119_143543_559136.png"
+        },
+        {
+          "date": "2026-11-19T15:47:54.152Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:47:56.752Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:48:29.191Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/unmeasurable_20261119_154823_764732.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/unmeasurable_20261119_143543_559136.png"
+        },
+        {
+          "date": "2026-11-19T15:58:29.106Z",
+          "kind": "auto-saved-before-image",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:58:32.123Z",
+          "kind": "image-rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-19T15:59:04.268Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/unmeasurable_20261119_155900_309345.png",
+          "previousMode": "clean",
+          "reviewPassed": true,
+          "previousSceneImage": "assets/generated/unmeasurable_20261119_143543_559136.png"
+        }
+      ],
+      "meaning": "잴 수 없는",
+      "mnemonic": "안 매져, 러블리! → 아이가 엄마에게 “엄마, 나 얼마나 사랑해?”라고 묻자 엄마가 줄자를 들고 웃으며 “우리 러블리 사랑은 줄자로 안 재져! 끝이 없거든!”이라고 말한다.",
+      "sceneImage": "assets/generated/unmeasurable_20261119_143543_559136.png",
+      "stressMark": "un[mea]surable",
+      "excelImport": {
+        "footer": "계속 움직이는 러블리의 몸길이를 잴 수 없다.",
+        "dialogue": "“안 매져, 러블리!” / “가만히 좀 있어!”",
+        "sourceRow": 14,
+        "stressMark": "un[mea]surable"
+      },
+      "sceneSpeech": "줄자로 안 재져! 끝이 없거든!",
+      "translation": "자녀를 향한 그녀의 사랑은 헤아릴 수 없다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:35:47.597Z",
+          "mode": "clean",
+          "path": "assets/generated/unmeasurable_20261119_143543_559136.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        },
+        {
+          "date": "2026-11-19T15:42:29.229Z",
+          "mode": "clean",
+          "path": "assets/generated/unmeasurable_20261119_154224_814915.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        },
+        {
+          "date": "2026-11-19T15:44:43.216Z",
+          "mode": "clean",
+          "path": "assets/generated/unmeasurable_20261119_154437_854767.png",
+          "source": "현재 문장 직접 재제작 · QA 재검토",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 83,
+            "issues": [
+              "말풍선이 너무 작아 320px 모바일에서 읽기 어려움.",
+              "기대 핵심 대사 '우리 러블리 사랑은 줄자로 안 재져! 끝이 없거든!'가 말풍선에 없음.",
+              "아이의 질문 대사만 있고 엄마의 대사가 빠져 있음."
+            ],
+            "method": "vision-image-qa-v454",
+            "passed": false,
+            "scores": {
+              "composition": 23,
+              "textHygiene": 25,
+              "sceneMeaning": 20,
+              "speechReadability": 15
+            },
+            "retryFeedback": "말풍선을 충분히 크게 만들어 글씨가 굵고 명확하게 보이도록 하세요. 아이와 엄마의 대사를 모두 포함하고, 특히 엄마의 핵심 대사 '우리 러블리 사랑은 줄자로 안 재져! 끝이 없거든!'를 반드시 넣어 주세요. 320px 모바일 화면에서 읽기 편한 크기와 배치로 조정해 주세요."
+          }
+        },
+        {
+          "date": "2026-11-19T15:48:29.191Z",
+          "mode": "clean",
+          "path": "assets/generated/unmeasurable_20261119_154823_764732.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        },
+        {
+          "date": "2026-11-19T15:59:04.268Z",
+          "mode": "clean",
+          "path": "assets/generated/unmeasurable_20261119_155900_309345.png",
+          "source": "현재 문장 직접 재제작 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-13",
+      "ipa": "θret",
+      "pos": "미확인",
+      "word": "threat",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 15행 · 하단 설명: 마을을 덮친 폭풍이 주민들에게 큰 위협이 된다. · 추가 말풍선: “나무가 쓰러지겠어!” / “위험해! 피해!” · 품사/강세 사전 대조 필요",
+      "scene": "태풍이 몰아치는 마을 거리에서 거대한 가로수가 집 쪽으로 기울고 주민들이 놀라 대피한다.",
+      "hangul": "쓰렛 → 쓰러뜨릴 듯한 위협",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "The storm poses a serious threat to the town.",
+      "history": [
+        {
+          "date": "2026-11-19T14:36:30.273Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/threat_20261119_143625_631533.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "위협",
+      "mnemonic": "폭풍에 가로수가 심하게 휘어지자 주민이 “저러다 쓰러뜨리겠어! 위험해!”라고 외치며 사람들을 피신시킨다.",
+      "sceneImage": "assets/generated/threat_20261119_143625_631533.png",
+      "excelImport": {
+        "footer": "마을을 덮친 폭풍이 주민들에게 큰 위협이 된다.",
+        "dialogue": "“나무가 쓰러지겠어!” / “위험해! 피해!”",
+        "sourceRow": 15
+      },
+      "sceneSpeech": "나무가 쓰러지겠어!",
+      "translation": "폭풍은 마을에 심각한 위협이 된다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:36:30.273Z",
+          "mode": "clean",
+          "path": "assets/generated/threat_20261119_143625_631533.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-14",
+      "ipa": "ˈθretən",
+      "pos": "미확인",
+      "word": "threaten",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 16행 · 하단 설명: 상대를 쓰러뜨리겠다고 말하며 위협한다. · 추가 말풍선: “가만 안 둬!” / “쓰러뜨린다!” · 품사/강세 사전 대조 필요",
+      "scene": "거리에서 화가 난 남자가 주먹을 쥐고 상대에게 다가간다. 상대는 두려워하며 뒷걸음질 친다. 직접적인 폭행은 없다.",
+      "hangul": "쓰레튼 → 쓰러뜨린다!",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "The man threatened to hurt him.",
+      "history": [
+        {
+          "date": "2026-11-19T14:37:10.290Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/threaten_20261119_143706_400389.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "위협하다",
+      "mnemonic": "화가 난 남자가 상대에게 주먹을 들이밀며 “가만 안 둬! 쓰러뜨린다!”라고 겁을 준다.",
+      "sceneImage": "assets/generated/threaten_20261119_143706_400389.png",
+      "excelImport": {
+        "footer": "상대를 쓰러뜨리겠다고 말하며 위협한다.",
+        "dialogue": "“가만 안 둬!” / “쓰러뜨린다!”",
+        "sourceRow": 16
+      },
+      "sceneSpeech": "가만 안 둬!",
+      "translation": "그 남자는 그를 해치겠다고 위협했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:37:10.290Z",
+          "mode": "clean",
+          "path": "assets/generated/threaten_20261119_143706_400389.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-15",
+      "ipa": "spɔɪl",
+      "pos": "미확인",
+      "word": "spoil",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 17행 · 하단 설명: 결말을 미리 말해 영화 보는 재미를 망친다. · 추가 말풍선: “범인이 누구냐면…” / “스포일하지 마!” · 품사/강세 사전 대조 필요",
+      "scene": "영화관 앞에서 한 친구가 결말을 말하려 하자 다른 친구가 귀를 막고 놀라며 소리친다.",
+      "hangul": "스포일 → 스포일러",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Don't spoil the surprise!",
+      "history": [
+        {
+          "date": "2026-11-19T14:37:51.556Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/spoil_20261119_143746_341293.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "망치다",
+      "mnemonic": "영화 결말을 말하려는 친구에게 다른 친구가 “스포일하지 마! 재미 다 망치잖아!”라고 외친다.",
+      "sceneImage": "assets/generated/spoil_20261119_143746_341293.png",
+      "excelImport": {
+        "footer": "결말을 미리 말해 영화 보는 재미를 망친다.",
+        "dialogue": "“범인이 누구냐면…” / “스포일하지 마!”",
+        "sourceRow": 17
+      },
+      "sceneSpeech": "범인이 누구냐면…",
+      "translation": "깜짝 선물을 망치지 마!",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 98,
+          "issues": [
+            "여자 친구의 놀란 표정과 귀를 막는 행동이 영화 결말을 말하려는 남자 친구의 말과 잘 어울림.",
+            "말풍선 크기와 글씨 크기가 충분히 크고 명확하여 320px 모바일 화면에서도 읽기 쉬움.",
+            "장면 구도와 배경이 영화관 앞임을 명확히 보여줘 상황 이해에 도움됨."
+          ],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 23,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": "다음 이미지 생성 시 여자 친구의 대사로 '스포일하지 마! 재미 다 망치잖아!'를 추가하여 대화가 더 명확히 드러나도록 하면 좋겠습니다."
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:37:51.556Z",
+          "mode": "clean",
+          "path": "assets/generated/spoil_20261119_143746_341293.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 98,
+            "issues": [
+              "여자 친구의 놀란 표정과 귀를 막는 행동이 영화 결말을 말하려는 남자 친구의 말과 잘 어울림.",
+              "말풍선 크기와 글씨 크기가 충분히 크고 명확하여 320px 모바일 화면에서도 읽기 쉬움.",
+              "장면 구도와 배경이 영화관 앞임을 명확히 보여줘 상황 이해에 도움됨."
+            ],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 23,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": "다음 이미지 생성 시 여자 친구의 대사로 '스포일하지 마! 재미 다 망치잖아!'를 추가하여 대화가 더 명확히 드러나도록 하면 좋겠습니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "xlsx-1794967207272-16",
+      "ipa": "spɔɪl",
+      "pos": "미확인",
+      "word": "spoil",
+      "flags": [],
+      "image": "",
+      "notes": "엑셀 18행 · 하단 설명: 아이를 지나치게 오냐오냐하면 버릇이 나빠질 수 있다. · 추가 말풍선: “오냐오냐, 다 사 줄게!” / “버릇 망쳐요!” · 품사/강세 사전 대조 필요",
+      "scene": "장난감 가게에서 할머니가 양손 가득 장난감을 사 주고 아이는 또 다른 장난감을 달라고 조른다. 옆에서 엄마가 걱정스럽게 바라본다.",
+      "hangul": "스포일 → 버릇을 스포일하다",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        0
+      ],
+      "example": "Grandparents often spoil their grandchildren.",
+      "history": [
+        {
+          "date": "2026-11-19T14:38:38.520Z",
+          "kind": "excel-generated-image",
+          "newImage": "assets/generated/spoil_20261119_143833_469133.png",
+          "reviewPassed": true
+        }
+      ],
+      "meaning": "오냐오냐하다",
+      "mnemonic": "아이가 장난감을 또 사 달라고 조르자 할머니가 “오냐오냐, 다 사 줄게!”라고 말한다. 엄마는 “너무 오냐오냐하면 버릇 망쳐요!”라고 말린다.",
+      "sceneImage": "assets/generated/spoil_20261119_143833_469133.png",
+      "excelImport": {
+        "footer": "아이를 지나치게 오냐오냐하면 버릇이 나빠질 수 있다.",
+        "dialogue": "“오냐오냐, 다 사 줄게!” / “버릇 망쳐요!”",
+        "sourceRow": 18
+      },
+      "sceneSpeech": "오냐오냐, 다 사 줄게!",
+      "translation": "조부모님은 손주들을 오냐오냐하며 버릇없이 키우기도 한다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 98,
+          "issues": [
+            "엄마의 대사가 없어 엄마의 걱정스러운 표정과 역할이 조금 더 드러나면 좋겠습니다."
+          ],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 23,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": "엄마의 대사를 한 줄 정도 추가하여 장면의 의미가 더 명확해지도록 해주세요. 예를 들어, 엄마가 '너무 오냐오냐하면 버릇 망쳐요!'라고 말하는 말풍선을 추가해 주세요."
+        },
+        "excelImported": true
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-19T14:38:38.520Z",
+          "mode": "clean",
+          "path": "assets/generated/spoil_20261119_143833_469133.png",
+          "source": "v5.1.6 엑셀 원문 이미지 · QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 98,
+            "issues": [
+              "엄마의 대사가 없어 엄마의 걱정스러운 표정과 역할이 조금 더 드러나면 좋겠습니다."
+            ],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 23,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": "엄마의 대사를 한 줄 정도 추가하여 장면의 의미가 더 명확해지도록 해주세요. 예를 들어, 엄마가 '너무 오냐오냐하면 버릇 망쳐요!'라고 말하는 말풍선을 추가해 주세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bulk-1794806722837-0-dt0y5fl",
+      "ipa": "/əˈbæn.dən/",
+      "pos": "동사",
+      "word": "abandon",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "친구가 뺏은 돈을 돌려달라는 장면",
+      "hangul": "어밴던",
+      "rework": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "published",
+      "stress": [
+        1,
+        4
+      ],
+      "example": "They had to abandon the plan.",
+      "history": [
+        {
+          "date": "2026-11-16T05:25:56.246Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-16T06:38:38.672Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/abandon_20261116_063838_119341.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-16T06:48:06.139Z",
+          "kind": "scene-candidate-rejected",
+          "image": "assets/generated/abandon_20261116_063838_119341.png",
+          "reason": "말풍선 글 오타"
+        },
+        {
+          "date": "2026-11-16T06:48:22.737Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/abandon_20261116_063838_119341.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-16T06:50:21.824Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/abandon_20261116_065021_458201.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-16T06:50:44.274Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/abandon_20261116_065021_458201.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-16T06:50:53.435Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/abandon_20261116_065021_458201.png",
+          "qualityScore": 0,
+          "previousFlags": [],
+          "previousRework": null,
+          "qualityWarnings": [
+            "AI 품질평가 미실시",
+            "품질평가 0점 (권장 85점 미만)"
+          ]
+        },
+        {
+          "date": "2026-11-16T06:50:53.435Z",
+          "kind": "student-published",
+          "image": "assets/generated/abandon_20261116_065021_458201.png"
+        }
+      ],
+      "meaning": "버리다, 포기하다",
+      "mnemonic": "“어! 네가 뺀 돈 이잖야! 돌려줘!”",
+      "evaluation": null,
+      "sceneImage": "assets/generated/abandon_20261116_065021_458201.png",
+      "sceneSpeech": "",
+      "translation": "그들은 계획을 포기해야 했다.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T05:25:56.246Z",
+        "model": "gpt-4.1-mini",
+        "score": 70,
+        "summary": "발음 연상에서 '던' 부분의 변형이 아쉽고, 연상 문장에 존재하지 않는 단어가 포함되어 의미 연결이 약간 모호함. 하지만 뜻과 장면은 적절히 연결되어 있어 전체적으로 무난한 편임.",
+        "candidate": "어! 밴댄스 그만둬!"
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-16T06:50:21.824Z",
+          "mode": "clean",
+          "path": "assets/generated/abandon_20261116_065021_458201.png",
+          "source": "AI 생성 시안",
+          "reviewedAt": "2026-11-16T06:50:44.275Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/generated/abandon_20261116_063838_119341.png"
+      ]
+    },
+    {
+      "id": "bulk-1794806722837-1-tu5zktc",
+      "ipa": "/əˈdæpt/",
+      "pos": "동사",
+      "word": "adapt",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "어댑터에 노트북 전원코드를 꼽는 손, 노트북 사용자가 살짝 웃으며 말하는 장면\n노트북 모니터는 사용자를 향하고 있다",
+      "hangul": "어댑트",
+      "rework": null,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "published",
+      "stress": [
+        1,
+        5
+      ],
+      "example": "We must adapt to change.",
+      "history": [
+        {
+          "date": "2026-11-16T05:26:03.222Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-17T16:31:27.220Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달"
+        },
+        {
+          "date": "2026-11-17T16:31:27.220Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-17T17:11:54.370Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_171153_958484.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:12:32.006Z",
+          "kind": "rework-start",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-17T17:12:59.135Z",
+          "kind": "scene-candidate-rejected",
+          "image": "assets/generated/adapt_20261117_171153_958484.png",
+          "reason": "모니터가 인물쪽으로 향해야 하는데 반대방향이야"
+        },
+        {
+          "date": "2026-11-17T17:13:22.292Z",
+          "kind": "rework-start",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-17T17:15:15.275Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/adapt_20261117_171153_958484.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-17T17:15:20.069Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_171519_521498.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:16:20.214Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/adapt_20261117_171519_521498.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-17T17:16:28.653Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_171628_302809.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:16:45.929Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/adapt_20261117_171628_302809.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-17T17:16:50.024Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_171649_499902.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:20:54.028Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_172053_535362.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:22:27.470Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/adapt_20261117_171649_499902.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-17T17:22:49.364Z",
+          "kind": "rework-start",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-17T17:26:02.501Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/adapt_20261117_172053_535362.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-17T17:26:07.968Z",
+          "kind": "rework-start",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-17T17:27:11.974Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_172711_570525.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:28:49.933Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/adapt_20261117_172711_570525.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-17T17:29:16.673Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/adapt_20261117_172916_304751.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:31:40.589Z",
+          "kind": "draft-saved",
+          "status": "rejected"
+        },
+        {
+          "date": "2026-11-17T17:31:54.049Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/adapt_20261117_172916_304751.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        },
+        {
+          "date": "2026-11-17T17:32:00.129Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/adapt_20261117_172916_304751.png",
+          "qualityScore": 0,
+          "previousFlags": [],
+          "previousRework": null,
+          "qualityWarnings": [
+            "AI 품질평가 미실시",
+            "품질평가 0점 (권장 85점 미만)"
+          ]
+        },
+        {
+          "date": "2026-11-17T17:32:00.129Z",
+          "kind": "student-published",
+          "image": "assets/generated/adapt_20261117_172916_304751.png"
+        }
+      ],
+      "meaning": "적응하다",
+      "mnemonic": "어댑터에 끼우니까 바로 적응했어!",
+      "evaluation": null,
+      "sceneImage": "assets/generated/adapt_20261117_172916_304751.png",
+      "sceneSpeech": "",
+      "translation": "우리는 변화에 적응해야 한다.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": false,
+      "batchSuggestion": {
+        "date": "2026-11-17T16:31:27.220Z",
+        "model": "gpt-4.1-mini",
+        "score": null,
+        "reviews": [
+          {
+            "error": "",
+            "score": 93,
+            "passed": false,
+            "candidate": 1
+          },
+          {
+            "error": "",
+            "score": 88,
+            "passed": false,
+            "candidate": 2
+          },
+          {
+            "error": "",
+            "score": 93,
+            "passed": false,
+            "candidate": 3
+          }
+        ],
+        "summary": "3차 시도에서 검수 기준을 통과한 후보가 없어 그림 생성을 보류했습니다.",
+        "attempts": [
+          {
+            "round": 1,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 91,
+            "candidates": [
+              {
+                "score": 91,
+                "passed": false,
+                "mnemonic": "“어답터 끼우니까 바로 적응했어!”"
+              },
+              {
+                "score": 88,
+                "passed": false,
+                "mnemonic": "“어댑터 바꿨더니 바로 적응됐어!”"
+              },
+              {
+                "score": 80,
+                "passed": false,
+                "mnemonic": "“어답터 없으면 기기 적응 못 해!”"
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 85,
+            "candidates": [
+              {
+                "score": 83,
+                "passed": false,
+                "mnemonic": "어답터 끼우니까 바로 적응했어!"
+              },
+              {
+                "score": 85,
+                "passed": false,
+                "mnemonic": "어댑터 바꿨더니 바로 적응됐어!"
+              },
+              {
+                "score": 80,
+                "passed": false,
+                "mnemonic": "어답터 없으면 기기 적응 못 해!"
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 93,
+            "candidates": [
+              {
+                "score": 93,
+                "passed": false,
+                "mnemonic": "어댑터 끼우니까 바로 적응했어!"
+              },
+              {
+                "score": 88,
+                "passed": false,
+                "mnemonic": "어댑터 바꿨더니 바로 적응됐어!"
+              },
+              {
+                "score": 93,
+                "passed": false,
+                "mnemonic": "어댑터 없으면 기기 적응 못 해!"
+              }
+            ]
+          }
+        ],
+        "candidate": "",
+        "vetoReason": "독립 평가 기준 미달",
+        "attemptCount": 3,
+        "strictReview": null,
+        "anchorResearch": {
+          "model": "gpt-4.1-mini",
+          "method": "phonetic-anchor-research-v450",
+          "anchors": [
+            {
+              "anchor": "어댑터",
+              "reason": "핵심 강세부 /ˈdæpt/와 매우 유사하며, 실제 널리 쓰이는 외래어이고 기능과 의미가 영어 단어와 직접 연결됨",
+              "ipaSpan": "/əˈdæpt/",
+              "verdict": "pass",
+              "coverage": 80,
+              "naturalUse": "전자기기나 컴퓨터 주변기기에서 많이 쓰이는 외래어",
+              "meaningBridge": "어댑터는 환경이나 기기에 맞게 전압이나 형태를 '적응'시켜 주는 장치로 adapt의 '적응하다' 뜻과 직접 연결됨"
+            },
+            {
+              "anchor": "어댑트",
+              "reason": "원어 발음과 거의 일치하며, 의미와 기능이 직접 연결되어 학습용으로 적합함",
+              "ipaSpan": "/əˈdæpt/",
+              "verdict": "pass",
+              "coverage": 90,
+              "naturalUse": "영어 발음을 거의 그대로 음차한 외래어 형태, 주로 IT나 학습 관련 문서에서 사용됨",
+              "meaningBridge": "adapt의 뜻인 '적응하다'를 그대로 음차하여 의미 연결이 명확함"
+            },
+            {
+              "anchor": "애닦다",
+              "reason": "발음 일부만 닮고 의미 연결이 전혀 없어 기억 고리로 부적합함",
+              "ipaSpan": "/æˈdæp/ (부분)",
+              "verdict": "reject",
+              "coverage": 30,
+              "naturalUse": "'애닦다'는 실제 한국어 단어로, '아이를 닦다'라는 뜻이나 매우 제한적이고 일상적이지 않음",
+              "meaningBridge": "뜻과 adapt의 '적응하다'가 연결되지 않으며, 발음도 일부 음절만 닮음"
+            },
+            {
+              "anchor": "애닦이",
+              "reason": "의미와 발음 모두 연결되지 않아 적합하지 않음",
+              "ipaSpan": "/æˈdæp/ (부분)",
+              "verdict": "reject",
+              "coverage": 30,
+              "naturalUse": "아기나 아이를 닦는 행위를 뜻하는 명사형, 일상적이지 않음",
+              "meaningBridge": "뜻과 adapt의 의미가 무관하고 발음도 부분적 유사에 그침"
+            },
+            {
+              "anchor": "어답터",
+              "reason": "발음은 유사하나 자연스러운 표준 외래어가 아니고 사용 빈도가 낮음",
+              "ipaSpan": "/əˈdæpt/",
+              "verdict": "reject",
+              "coverage": 70,
+              "naturalUse": "어댑터의 변형 형태로 간혹 쓰이나 표준 외래어는 아님",
+              "meaningBridge": "기능과 의미는 어댑터와 같으나 표준성 부족으로 학습용으로 권장하지 않음"
+            }
+          ],
+          "researchSummary": "adapt는 /əˈdæpt/의 핵심 강세부와 발음이 가장 잘 포착되는 외래어 '어댑터'와 '어댑트'가 실제로 널리 쓰이며, 두 단어 모두 '적응하다'의 의미와 기능이 영어 단어와 직접 연결되어 있어 기억 고리로 적합하다. 일부 비슷한 발음의 한국어 단어들은 의미 연결이 없거나 발음 유사도가 낮아 reject한다. 따라서 '어댑터'와 '어댑트'가 최적의 발음 고리 후보이다."
+        }
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-17T17:29:16.673Z",
+          "mode": "clean",
+          "path": "assets/generated/adapt_20261117_172916_304751.png",
+          "source": "AI 생성 시안",
+          "reviewedAt": "2026-11-17T17:31:54.049Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/generated/adapt_20261117_171153_958484.png",
+        "assets/generated/adapt_20261117_171519_521498.png",
+        "assets/generated/adapt_20261117_171628_302809.png",
+        "assets/generated/adapt_20261117_171649_499902.png",
+        "assets/generated/adapt_20261117_172053_535362.png",
+        "assets/generated/adapt_20261117_172711_570525.png"
+      ]
+    },
+    {
+      "id": "bulk-1794806722837-2-xodvujm",
+      "ipa": "/ədˈmaɪr/",
+      "pos": "동사",
+      "word": "admire",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "화가 친구가 갤러리에서 ‘어드마이어’라는 별명을 가진 동료에게 그의 그림에 대해 감탄을 표현하는 장면",
+      "hangul": "어드마이어",
+      "rework": {
+        "date": "2026-11-17T18:32:48.963Z",
+        "kind": "mnemonic",
+        "reason": "AI 자동 제작 · 관리자 최종 공개 대기",
+        "candidates": [
+          {
+            "scene": "친구들이 모인 자리에서 한 친구가 존경하는 선배 ‘마이어’를 향해 진심 어린 존경을 표현하는 장면",
+            "anchor": "/ədˈmaɪr/ 중 강세가 있는 ‘마이어’ 부분이 한국어 인명 ‘마이어’와 거의 완벽 일치, 앞 ‘어드’는 영어 접두사 느낌으로 자연스러운 음절 구분",
+            "reason": "‘마이어’라는 인명을 통해 영어 단어의 강세 부분과 완벽히 일치하는 발음 고리를 마련했고, 친구가 선배를 존경하는 행동 자체가 ‘admire’ 의미를 직접 보여줌",
+            "quality": "weak",
+            "mnemonic": "“마이어 형님, 진짜 존경합니다!”",
+            "selfScores": {
+              "sound": 28,
+              "visual": 18,
+              "meaning": 25,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "화가 친구가 갤러리에서 ‘어드마이어’라는 별명을 가진 동료에게 그의 그림에 대해 감탄을 표현하는 장면",
+            "anchor": "‘어드마이어’가 /ədˈmaɪr/와 90% 이상 음가 일치, 특히 핵심 강세 /ˈmaɪr/가 ‘마이어’로 자연스러운 이름 발음",
+            "reason": "‘어드마이어’라는 별명과 감탄하는 대사로 ‘admire’의 뜻을 말과 행동으로 직접 연결, 별명 사용이 자연스러운 대화체로 표현됨",
+            "quality": "good",
+            "mnemonic": "“어드마이어, 그 그림 정말 감탄스러워!”",
+            "selfScores": {
+              "sound": 27,
+              "visual": 19,
+              "meaning": 25,
+              "natural": 23
+            }
+          },
+          {
+            "scene": "공식 모임에서 사회자가 존경받는 인물 ‘마이어 씨’에게 존경과 감탄을 표하는 진중한 순간",
+            "anchor": "영어 /ədˈmaɪr/의 핵심 음절 ‘마이어’가 한국어 인명 ‘마이어’에 정확히 대응, ‘어드’는 무리 없이 영어 접두사 느낌으로 포용 가능",
+            "reason": "‘마이어’라는 이름이 영어 발음과 매우 유사하며, 존경의 뜻이 대사와 상황에서 직접 드러나 ‘admire’ 의미와 발음 고리를 동시에 충족",
+            "quality": "weak",
+            "mnemonic": "“마이어 씨, 당신을 정말 존경합니다.”",
+            "selfScores": {
+              "sound": 29,
+              "visual": 17,
+              "meaning": 25,
+              "natural": 25
+            }
+          }
+        ],
+        "mnemonicApproved": true
+      },
+      "scores": [
+        25,
+        22,
+        20,
+        18
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "I admire her courage.",
+      "history": [
+        {
+          "date": "2026-11-16T05:26:10.205Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-17T17:35:01.880Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달"
+        },
+        {
+          "date": "2026-11-17T17:35:01.880Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-17T18:15:01.691Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달"
+        },
+        {
+          "date": "2026-11-17T18:15:01.692Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-17T18:33:16.771Z",
+          "kind": "generated-image",
+          "source": "v4.6.1-auto",
+          "newImage": "assets/generated/admire_20261117_183313_653877.png",
+          "reviewScore": 100,
+          "reviewPassed": true
+        },
+        {
+          "date": "2026-11-17T18:33:18.401Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "존경하다, 감탄하다",
+      "mnemonic": "“어드마이어, 그 그림 정말 감탄스러워!”",
+      "evaluation": {
+        "model": "gpt-4.1-mini",
+        "status": "ai",
+        "reasons": [
+          "발음 /ədˈmaɪr/의 핵심 강세 음절 '마이어'가 '어드마이어'에서 자연스럽게 대응되어 발음 연상으로 매우 적합함. 다만 접두사 '어드' 부분은 약간 음가 차이가 있으나 전체적으로 90% 이상 일치하는 점이 긍정적임.",
+          "한국어 대사 '어드마이어, 그 그림 정말 감탄스러워!'는 자연스러운 구어체이며 실제 일상에서 감탄을 표현하는 문장으로 적절함.",
+          "장면 설명에서 화가 친구가 '어드마이어'라는 별명을 가진 동료에게 감탄을 표현하는 상황은 의미가 직관적으로 이해되고, 감탄하는 행위 자체가 뜻을 잘 전달함.",
+          "한 컷 장면에서 별명을 부르며 감탄하는 행동 자체가 의미를 담고 있어 장면과 뜻 연결이 명확함. 다만 별명 사용이 다소 특수하므로 약간 감점함."
+        ],
+        "summary": "'admire'의 발음과 한국어 대사 '어드마이어'가 핵심 강세 음절에서 매우 잘 일치하며, 자연스러운 감탄 표현과 장면의 의미 연결도 우수함. 다만 접두사 음가 차이와 별명 사용 특수성으로 일부 감점함."
+      },
+      "sceneImage": "assets/generated/admire_20261117_183313_653877.png",
+      "sceneSpeech": "어드마이어, 그 그림 정말 감탄스러워!",
+      "translation": "나는 그녀의 용기에 감탄한다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "batchSuggestion": {
+        "date": "2026-11-17T18:32:48.963Z",
+        "model": "gpt-4.1-mini",
+        "score": 85,
+        "reviews": [
+          {
+            "error": "",
+            "score": 91,
+            "passed": false,
+            "candidate": 1
+          },
+          {
+            "error": "",
+            "score": 85,
+            "passed": true,
+            "candidate": 2
+          },
+          {
+            "error": "",
+            "score": 86,
+            "passed": false,
+            "candidate": 3
+          }
+        ],
+        "summary": "'admire'의 발음과 한국어 대사 '어드마이어'가 핵심 강세 음절에서 매우 잘 일치하며, 자연스러운 감탄 표현과 장면의 의미 연결도 우수함. 다만 접두사 음가 차이와 별명 사용 특수성으로 일부 감점함.",
+        "attempts": [
+          {
+            "round": 1,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 80,
+            "candidates": [
+              {
+                "score": 80,
+                "passed": false,
+                "mnemonic": "“어드마이어, 이 제품 최고야!”"
+              },
+              {
+                "score": 80,
+                "passed": false,
+                "mnemonic": "“어드마이어, 그 배우 연기 정말 대단해!”"
+              },
+              {
+                "score": 55,
+                "passed": false,
+                "mnemonic": "“이거 어드마이어, 진짜 멋져 보여!”"
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "passed": true,
+            "feedback": "통과",
+            "bestScore": 91,
+            "candidates": [
+              {
+                "score": 91,
+                "passed": false,
+                "mnemonic": "“마이어 형님, 진짜 존경합니다!”"
+              },
+              {
+                "score": 85,
+                "passed": true,
+                "mnemonic": "“어드마이어, 그 그림 정말 감탄스러워!”"
+              },
+              {
+                "score": 86,
+                "passed": false,
+                "mnemonic": "“마이어 씨, 당신을 정말 존경합니다.”"
+              }
+            ]
+          }
+        ],
+        "candidate": "“어드마이어, 그 그림 정말 감탄스러워!”",
+        "vetoReason": "",
+        "imageReview": {
+          "model": "gpt-4.1-mini",
+          "total": 100,
+          "issues": [],
+          "method": "vision-image-qa-v454",
+          "passed": true,
+          "scores": {
+            "composition": 25,
+            "textHygiene": 25,
+            "sceneMeaning": 25,
+            "speechReadability": 25
+          },
+          "retryFeedback": ""
+        },
+        "attemptCount": 2,
+        "strictReview": {
+          "model": "gpt-4.1-mini",
+          "checks": {
+            "soundDirect": true,
+            "meaningDirect": true,
+            "naturalKorean": true
+          },
+          "passed": true,
+          "evidence": {
+            "criticalIssue": "",
+            "meaningEvidence": "화가 친구가 갤러리에서 ‘어드마이어’라는 별명을 가진 동료의 그림에 감탄하는 장면으로 ‘존경하다, 감탄하다’ 뜻과 직접 연결됨",
+            "phoneticEvidence": "‘어드마이어’는 /ədˈmaɪr/의 핵심 강세 음절 /ˈmaɪr/를 ‘마이어’로 자연스럽게 발음하며 전체 음가와 90% 이상 일치함"
+          }
+        },
+        "anchorResearch": {
+          "model": "gpt-4.1-mini",
+          "method": "phonetic-anchor-research-v514",
+          "anchors": [
+            {
+              "anchor": "어드마이어",
+              "reason": "핵심 강세 /ˈmaɪr/가 '마이어' 인명으로 자연스럽게 발음되고, '어드'는 영어 접두사 느낌을 주어 전체 발음과 매우 유사함. 인명으로 설정해 존경·감탄 상황과 연결 가능하여 의미-발음 다 만족함.",
+              "ipaSpan": "/ədˈmaɪr/",
+              "verdict": "pass",
+              "coverage": 90,
+              "naturalUse": "외래어로는 잘 쓰이지 않으나, '어드마이어'를 이름이나 별명으로 활용 가능하며, 한국어에서 '마이어'가 인명으로 쓰임",
+              "meaningBridge": "admire의 '존경하다, 감탄하다' 뜻과 '어드마이어'라는 이름을 가진 인물을 존경하거나 감탄하는 상황으로 연결 가능 (storyBridge)"
+            },
+            {
+              "anchor": "마이어",
+              "reason": "발음 핵심부와 일치하나, 의미 연결이 약해 단독 사용은 기억 고리로 부족함.",
+              "ipaSpan": "/ˈmaɪr/",
+              "verdict": "reject",
+              "coverage": 80,
+              "naturalUse": "한국어에서 외국인 이름이나 브랜드명으로 쓰임",
+              "meaningBridge": "admire의 강세 음절과 일치하나, 단독으로는 존경·감탄 의미와 직접 연결되지 않아 보조적 역할만 가능"
+            }
+          ],
+          "researchSummary": "admire /ədˈmaɪr/는 핵심 강세가 /ˈmaɪr/로, 한국어에서 '마이어'라는 인명이나 브랜드명으로 자연스럽게 발음될 수 있음. '어드마이어'라는 형태는 영어 발음과 매우 유사하며, 인명이나 별명으로 활용해 존경하거나 감탄하는 상황을 설정하면 의미와 발음이 연결되는 storyBridge가 가능함. 단순 음절 조합이나 의미만 맞는 표현은 적합하지 않으며, 실제 쓰이는 인명이나 자연스러운 별명 형태가 가장 적합한 anchor임."
+        },
+        "imageAttemptCount": 1
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-17T18:33:16.771Z",
+          "mode": "clean",
+          "path": "assets/generated/admire_20261117_183313_653877.png",
+          "source": "v4.6.1 자동선정 · 이미지 QA 통과",
+          "imageReview": {
+            "model": "gpt-4.1-mini",
+            "total": 100,
+            "issues": [],
+            "method": "vision-image-qa-v454",
+            "passed": true,
+            "scores": {
+              "composition": 25,
+              "textHygiene": 25,
+              "sceneMeaning": 25,
+              "speechReadability": 25
+            },
+            "retryFeedback": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "bulk-1794806722837-3-8smsfp7",
+      "ipa": "/əˈproʊtʃ/",
+      "pos": "동사",
+      "word": "approach",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "",
+      "hangul": "어프로치",
+      "rework": {
+        "date": "2026-11-16T05:59:10.061Z",
+        "kind": "mnemonic",
+        "reason": "v4.3 AI 일괄 초안 제작 · 관리자 검수 대기",
+        "candidates": [
+          {
+            "scene": "친구가 치킨 배달 오자마자 문 앞으로 다가가는 모습",
+            "anchor": "proʊtʃ ↔ 프로 치",
+            "reason": "영어 'approach'의 핵심 소리 'proʊtʃ'를 '프로 치'로 자연스러운 한국어 단어인 '프로 치킨'에서 연상시켜, 치킨 배달이 다가오는 장면과 연결해 접근하다 의미를 직관적으로 표현함",
+            "quality": "good",
+            "mnemonic": "어, 프로 치킨 다가온다!",
+            "selfScores": {
+              "sound": 28,
+              "visual": 19,
+              "meaning": 23,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "축구 선수가 공에 다가가며 강하게 차는 장면",
+            "anchor": "əˈproʊtʃ ↔ 앞-로-쳐",
+            "reason": "'approach'의 음절을 '앞으로 쳐'라는 명령문으로 분해해, 어떤 대상에 접근해서 강하게 차는 행동과 뜻이 일치함",
+            "quality": "good",
+            "mnemonic": "앞으로 쳐!",
+            "selfScores": {
+              "sound": 27,
+              "visual": 18,
+              "meaning": 22,
+              "natural": 23
+            }
+          },
+          {
+            "scene": "경기장에서 프로 선수가 관중석 쪽으로 걸어오는 모습",
+            "anchor": "proʊtʃ ↔ 프로가",
+            "reason": "'proʊtʃ' 소리를 '프로가'로 변환해, 프로 선수가 다가오는 장면으로 접근하다라는 의미를 직관적으로 나타냄",
+            "quality": "good",
+            "mnemonic": "아, 프로가 다가온다!",
+            "selfScores": {
+              "sound": 26,
+              "visual": 19,
+              "meaning": 22,
+              "natural": 24
+            }
+          }
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "We approach the station.",
+      "history": [
+        {
+          "date": "2026-11-16T05:59:10.061Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "접근하다",
+      "mnemonic": "",
+      "translation": "우리는 역에 접근한다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T05:59:10.061Z",
+        "model": "gpt-4.1-mini",
+        "score": 25,
+        "summary": "발음과 연상 문장 모두 영어 발음과 한국어 핵심 소리 연결이 약하고, 자연스러운 구어체 표현과 의미 연결이 부족하다.",
+        "candidate": "어, 프로 치킨 다가온다!"
+      }
+    },
+    {
+      "id": "bulk-1794806722837-4-uw62p2u",
+      "ipa": "/ˈben.ə.fɪt/",
+      "pos": "명사",
+      "word": "benefit",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "",
+      "hangul": "베네핏",
+      "rework": {
+        "date": "2026-11-16T05:59:18.208Z",
+        "kind": "mnemonic",
+        "reason": "v4.3 AI 일괄 초안 제작 · 관리자 검수 대기",
+        "candidates": [
+          {
+            "scene": "친구가 헬스클럽 피트니스 회원권 덕분에 보너스 수입을 받은 상황",
+            "anchor": "ben(베네) + fit(피트)",
+            "reason": "‘ben’ 부분을 ‘베네’로, ‘fit’ 부분을 ‘피트’로 자연스럽게 한국어로 연결해 헬스장 피트니스 회원권이 ‘이익’의 원인임을 보여줌",
+            "quality": "good",
+            "mnemonic": "“베네, 피트 덕분에 돈 벌었어!”",
+            "selfScores": {
+              "sound": 27,
+              "visual": 19,
+              "meaning": 25,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "두 사람이 계약 후 한 사람이 상대방에게 이익을 챙긴 걸 알아차리는 순간",
+            "anchor": "ben(베) + ef(it)→‘네’ + ‘익’ 발음 연결",
+            "reason": "‘ben’을 ‘베’로, ‘ef’ 소리를 ‘네’로, ‘it’ 부분을 ‘익’으로 변형 없이 자연스럽게 연결해 ‘이익’을 의심하는 상황 대사로 표현",
+            "quality": "good",
+            "mnemonic": "“베, 네가 이익 챙겼네?”",
+            "selfScores": {
+              "sound": 28,
+              "visual": 18,
+              "meaning": 24,
+              "natural": 23
+            }
+          },
+          {
+            "scene": "누군가가 선물을 받으며 혜택을 누리는 장면",
+            "anchor": "benə(베네)",
+            "reason": "‘benə’ 발음을 ‘베네’로 한글화해 선물을 받는 순간 ‘혜택’을 직관적으로 표현함",
+            "quality": "good",
+            "mnemonic": "“베네, 선물 받았지?”",
+            "selfScores": {
+              "sound": 26,
+              "visual": 17,
+              "meaning": 23,
+              "natural": 25
+            }
+          }
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "Exercise has many benefits.",
+      "history": [
+        {
+          "date": "2026-11-16T05:59:18.208Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "이익, 혜택",
+      "mnemonic": "",
+      "translation": "운동에는 많은 이점이 있다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T05:59:18.208Z",
+        "model": "gpt-4.1-mini",
+        "score": 47,
+        "summary": "발음 연상은 일부 가능하나 한국어 문장과 의미 연결이 약하고 자연스러운 구어체 표현이 부족함. 장면 설명은 이해 가능하나 연상 효과가 미흡함.",
+        "candidate": "“베네, 피트 덕분에 돈 벌었어!”"
+      }
+    },
+    {
+      "id": "bulk-1794806722837-5-42gmokv",
+      "ipa": "/ˈkæp.tʃər/",
+      "pos": "동사",
+      "word": "capture",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "",
+      "hangul": "캡처",
+      "rework": {
+        "date": "2026-11-16T05:59:26.668Z",
+        "kind": "mnemonic",
+        "reason": "v4.3 AI 일괄 초안 제작 · 관리자 검수 대기",
+        "candidates": [
+          {
+            "scene": "사냥꾼이 새를 손으로 붙잡으며 외침",
+            "anchor": "캡(tʃər) = ‘캡’ + ‘잡다’의 줄임말 느낌",
+            "reason": "‘캡’ 소리가 붙잡는 행동의 직접적인 명령과 연결되고, ‘잡아’는 ‘붙잡다’ 뜻과 일치해 발음과 의미 모두 자연스럽고 직관적임",
+            "quality": "good",
+            "mnemonic": "“캡 잡아!”",
+            "selfScores": {
+              "sound": 28,
+              "visual": 19,
+              "meaning": 25,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "사진사가 카메라 셔터를 누르며 말함",
+            "anchor": "캡(tʃər) = 사진 촬영 ‘캡처’ 의미의 직관적 소리 고리",
+            "reason": "‘캡’과 ‘사진 찍다’가 포착하다 의미를 직접 보여주고, 실제 촬영 장면과 자연스러운 구어체 대사로 연결됨",
+            "quality": "good",
+            "mnemonic": "“캡, 사진 찍었어!”",
+            "selfScores": {
+              "sound": 27,
+              "visual": 18,
+              "meaning": 24,
+              "natural": 23
+            }
+          },
+          {
+            "scene": "누군가가 떨어지는 공을 손으로 재빨리 붙잡으며 말함",
+            "anchor": "캡(tʃər) = ‘캡’ + ‘딱’ 붙잡는 느낌 소리",
+            "reason": "붙잡는 순간 ‘딱’ 하는 느낌을 ‘캡’으로, 붙잡다 뜻과 연관된 상황을 하나의 짧고 강한 대사로 표현함",
+            "quality": "good",
+            "mnemonic": "“캡, 손에 딱!”",
+            "selfScores": {
+              "sound": 29,
+              "visual": 19,
+              "meaning": 23,
+              "natural": 25
+            }
+          }
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "The camera captured the moment.",
+      "history": [
+        {
+          "date": "2026-11-16T05:59:26.668Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "붙잡다, 포착하다",
+      "mnemonic": "",
+      "translation": "카메라가 그 순간을 포착했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T05:59:26.668Z",
+        "model": "gpt-4.1-mini",
+        "score": 55,
+        "summary": "발음과 연상 문장이 완전히 일치하지 않고, 자연스러운 한국어 표현과 의미 연상이 부족하며, 장면 묘사도 구체적이지 않아 개선이 필요함.",
+        "candidate": "“캡 잡아!”"
+      }
+    },
+    {
+      "id": "bulk-1794806722837-6-ti137ts",
+      "ipa": "/kənˈsiːl/",
+      "pos": "동사",
+      "word": "conceal",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "여자가 화장대 앞에서 컨실러를 정성스럽게 바르며 잡티를 완벽하게 가리는 순간.",
+      "hangul": "컨실",
+      "rework": {
+        "date": "2026-11-16T11:25:28.306Z",
+        "kind": "mnemonic",
+        "reason": "AI 자동 제작 · 관리자 최종 공개 대기",
+        "candidates": [
+          {
+            "scene": "여자가 거울 앞에서 컨실러를 사용해 얼굴 잡티를 가리고 있다.",
+            "anchor": "/kənˈsiːl/의 핵심 강세 음절 /ˈsiːl/과 ‘실러’가 거의 일치, 앞 음절 ‘컨’은 약음으로 자연스러운 차이 있음.",
+            "reason": "‘컨실러’는 ‘conceal’의 핵심 음절 /ˈsiːl/과 발음이 매우 유사하고, 잡티를 가리는 행동이 ‘숨기다’의 직접적 의미와 연결됨.",
+            "quality": "weak",
+            "mnemonic": "“컨실러로 잡티 숨겼어.”",
+            "selfScores": {
+              "sound": 28,
+              "visual": 19,
+              "meaning": 25,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "남자가 거울 앞에서 피곤해 보이는 다크서클을 컨실러로 가린 뒤 만족스러운 표정을 짓고 있다.",
+            "anchor": "/kənˈsiːl/의 /ˈsiːl/과 ‘실러’ 발음 일치, ‘컨’ 발음은 차이 있지만 자연스러운 약음 처리.",
+            "reason": "컨실러로 다크서클을 가리는 행위가 ‘conceal(숨기다)’ 뜻을 직관적으로 보여줌.",
+            "quality": "weak",
+            "mnemonic": "“컨실러 덕분에 다크서클 안 보여.”",
+            "selfScores": {
+              "sound": 27,
+              "visual": 18,
+              "meaning": 25,
+              "natural": 25
+            }
+          },
+          {
+            "scene": "여자가 화장대 앞에서 컨실러를 정성스럽게 바르며 잡티를 완벽하게 가리는 순간.",
+            "anchor": "/kənˈsiːl/에서 /ˈsiːl/과 ‘실러’가 음가상 일치, ‘컨’은 약음으로 차이 있으나 자연스러운 범위.",
+            "reason": "컨실러 사용으로 잡티를 숨기는 행동이 ‘conceal’의 의미와 발음 모두를 효과적으로 연상시킴.",
+            "quality": "weak",
+            "mnemonic": "“컨실러로 잡티 완벽히 숨겼어.”",
+            "selfScores": {
+              "sound": 28,
+              "visual": 19,
+              "meaning": 25,
+              "natural": 24
+            }
+          }
+        ],
+        "mnemonicApproved": true
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        3,
+        7
+      ],
+      "example": "He tried to conceal the truth.",
+      "history": [
+        {
+          "date": "2026-11-16T07:26:35.621Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달; 이미지 생성 생략"
+        },
+        {
+          "date": "2026-11-16T07:26:35.621Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-16T09:07:03.337Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달"
+        },
+        {
+          "date": "2026-11-16T09:07:03.337Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-16T09:41:15.550Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달"
+        },
+        {
+          "date": "2026-11-16T09:41:15.550Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-16T11:25:28.306Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달"
+        },
+        {
+          "date": "2026-11-16T11:25:28.306Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        },
+        {
+          "date": "2026-11-16T11:33:32.229Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/conceal_20261116_113331_177540.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": ""
+        }
+      ],
+      "meaning": "숨기다",
+      "mnemonic": "“컨실러로 잡티 완벽히 숨겼어.”",
+      "evaluation": null,
+      "sceneImage": "",
+      "sceneSpeech": "",
+      "translation": "그는 진실을 숨기려 했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "legacy-crop",
+      "speechRequired": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T11:25:28.306Z",
+        "model": "gpt-4.1-mini",
+        "score": null,
+        "reviews": [
+          {
+            "error": "",
+            "score": 94,
+            "passed": false,
+            "candidate": 1
+          },
+          {
+            "error": "",
+            "score": 94,
+            "passed": false,
+            "candidate": 2
+          },
+          {
+            "error": "",
+            "score": 94,
+            "passed": false,
+            "candidate": 3
+          }
+        ],
+        "summary": "3차 시도에서 검수 기준을 통과한 후보가 없어 그림 생성을 보류했습니다.",
+        "attempts": [
+          {
+            "round": 1,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 94,
+            "candidates": [
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "거울 앞에서 “컨실러로 잡티를 싹 숨겼어!”"
+              },
+              {
+                "score": 88,
+                "passed": false,
+                "mnemonic": "“컨실러 덕분에 얼굴 잡티가 안 보여.”"
+              },
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "“컨실러로 다크서클을 완벽히 숨겼어.”"
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 94,
+            "candidates": [
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "“컨실러로 잡티를 깔끔히 숨겼어.”"
+              },
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "“컨실러 하나면 다크서클도 완벽히 숨겨져.”"
+              },
+              {
+                "score": 88,
+                "passed": false,
+                "mnemonic": "“컨실러 덕분에 얼굴 잡티가 안 보여.”"
+              }
+            ]
+          },
+          {
+            "round": 3,
+            "passed": false,
+            "feedback": "독립 평가 기준 미달",
+            "bestScore": 94,
+            "candidates": [
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "“컨실러로 잡티 숨겼어.”"
+              },
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "“컨실러 덕분에 다크서클 안 보여.”"
+              },
+              {
+                "score": 94,
+                "passed": false,
+                "mnemonic": "“컨실러로 잡티 완벽히 숨겼어.”"
+              }
+            ]
+          }
+        ],
+        "candidate": "",
+        "vetoReason": "독립 평가 기준 미달",
+        "attemptCount": 3,
+        "strictReview": null,
+        "anchorResearch": {
+          "model": "gpt-4.1-mini",
+          "method": "phonetic-anchor-research-v450",
+          "anchors": [
+            {
+              "anchor": "컨실러",
+              "reason": "컨실러는 /kənˈsiːl/의 핵심 강세 음절 'siːl'과 매우 유사하며, 실제 한국어에서 잡티를 숨기는 화장품으로 널리 쓰임. 의미와 발음 모두 잘 연결됨.",
+              "ipaSpan": "/ˈsiːl/",
+              "verdict": "pass",
+              "coverage": 80,
+              "naturalUse": "화장품 이름으로 잡티를 숨기는 용도",
+              "meaningBridge": "conceal의 '숨기다'와 직접 연결됨"
+            }
+          ],
+          "researchSummary": "conceal의 IPA /kənˈsiːl/에서 핵심 음절 'siːl' 부분이 한국어 외래어 '컨실러'의 '-실러' 부분과 발음상 매우 유사함. 컨실러는 잡티를 숨기는 화장품으로, conceal의 '숨기다' 의미와 직접적으로 연결되어 학습자에게 좋은 연상 고리가 됨. 다만 전체 발음과 완벽 일치하는 단어는 없으나 핵심 강세 음절과 의미 연결이 충분하여 pass 판정."
+        }
+      },
+      "sceneCandidates": [
+        {
+          "date": "2026-11-16T11:33:32.229Z",
+          "mode": "clean",
+          "path": "assets/generated/conceal_20261116_113331_177540.png",
+          "source": "AI 생성 시안"
+        }
+      ]
+    },
+    {
+      "id": "bulk-1794806722837-7-l8k0udq",
+      "ipa": "/dɪˈskʌv.ər/",
+      "pos": "동사",
+      "word": "discover",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "",
+      "hangul": "디스커버",
+      "rework": {
+        "date": "2026-11-16T07:26:52.458Z",
+        "kind": "mnemonic",
+        "reason": "AI 자동 제작 · 관리자 최종 공개 대기",
+        "candidates": [
+          {
+            "scene": "한 사람이 땅을 파다가 반짝이는 금은보화를 발견하는 장면",
+            "anchor": "dɪˈskʌv ↔ 디-스커브(숨기다 숨은 것)",
+            "reason": "‘discover’의 첫 소리 dɪ와 ‘디’가 자연스럽게 연결되고, ‘스커브’가 ‘숨기다 숨은 것’을 연상시켜 숨은 보물을 발견하는 상황과 뜻이 직결됨",
+            "quality": "good",
+            "mnemonic": "저기! 숨은 보물 찾았어!",
+            "selfScores": {
+              "sound": 28,
+              "visual": 19,
+              "meaning": 24,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "한 사람이 숲속에서 잘 알려지지 않은 꽃을 찾아내고 가리키는 장면",
+            "anchor": "skʌv ↔ 스커브(꽃이 스며드는 소리)",
+            "reason": "‘skʌv’ 소리가 ‘스커브’로 자연스럽게 들리며, 신기한 꽃을 찾아내는 ‘발견’ 의미와 연결됨",
+            "quality": "good",
+            "mnemonic": "여기! 새 꽃 피었어!",
+            "selfScores": {
+              "sound": 26,
+              "visual": 20,
+              "meaning": 23,
+              "natural": 23
+            }
+          },
+          {
+            "scene": "한 사람이 오래된 지도를 펼쳐 숨겨진 길을 발견해 기뻐하는 장면",
+            "anchor": "dɪˈs ↔ 디스(지도에서), kʌv ↔ 커브(길의 굴곡)",
+            "reason": "‘디스커버’의 소리를 ‘디스’(지도)와 ‘커브’(길의 굴곡)로 분해해 ‘숨은 길 발견’ 상황에 자연스럽게 연결함",
+            "quality": "good",
+            "mnemonic": "이 지도에서 숨은 길 찾았다!",
+            "selfScores": {
+              "sound": 27,
+              "visual": 18,
+              "meaning": 25,
+              "natural": 24
+            }
+          }
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "They discover a new path.",
+      "history": [
+        {
+          "date": "2026-11-16T07:26:52.458Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달; 이미지 생성 생략"
+        },
+        {
+          "date": "2026-11-16T07:26:52.458Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "발견하다",
+      "mnemonic": "",
+      "translation": "그들은 새 길을 발견한다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T07:26:52.458Z",
+        "model": "gpt-4.1-mini",
+        "score": null,
+        "reviews": [
+          {
+            "error": "",
+            "score": 80,
+            "passed": false,
+            "candidate": 1
+          },
+          {
+            "error": "",
+            "score": 80,
+            "passed": false,
+            "candidate": 2
+          },
+          {
+            "error": "",
+            "score": 80,
+            "passed": false,
+            "candidate": 3
+          }
+        ],
+        "summary": "독립 평가 기준을 통과한 연상이 없어 자동 이미지 제작을 보류했습니다.",
+        "candidate": ""
+      }
+    },
+    {
+      "id": "bulk-1794806722837-8-1gh8ki8",
+      "ipa": "/ˈhez.ɪ.teɪt/",
+      "pos": "동사",
+      "word": "hesitate",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "",
+      "hangul": "헤지테이트",
+      "rework": {
+        "date": "2026-11-16T07:27:06.078Z",
+        "kind": "mnemonic",
+        "reason": "AI 자동 제작 · 관리자 최종 공개 대기",
+        "candidates": [
+          {
+            "scene": "헤어진 옷을 들여다보며 입을까 말까 고민하는 사람",
+            "anchor": "hez(헤즈) → 헤진",
+            "reason": "hes(헤즈) 음과 '헤진' 발음 연상, 옷 선택 때문에 주저하는 상황 직관적 연결",
+            "quality": "good",
+            "mnemonic": "헤진 옷 입고 망설였어",
+            "selfScores": {
+              "sound": 28,
+              "visual": 18,
+              "meaning": 24,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "연인이 헤어질지 말지 고민하며 멈칫하는 장면",
+            "anchor": "hes(헤즈) → 헤어질",
+            "reason": "hes 음과 '헤어질' 발음 연상, 주저하는 정서가 행동과 직접 연결됨",
+            "quality": "good",
+            "mnemonic": "헤어질까 말까 망설여",
+            "selfScores": {
+              "sound": 29,
+              "visual": 19,
+              "meaning": 25,
+              "natural": 25
+            }
+          },
+          {
+            "scene": "길을 헤치며 가다가 잠시 멈춰 서서 고민하는 모습",
+            "anchor": "hes(헤즈) → 헤치",
+            "reason": "hes 음과 '헤치' 발음 연상, 진행을 주저하는 행동으로 뜻과 연결됨",
+            "quality": "good",
+            "mnemonic": "헤치지 말고 잠깐 멈춰",
+            "selfScores": {
+              "sound": 27,
+              "visual": 17,
+              "meaning": 23,
+              "natural": 23
+            }
+          }
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "Do not hesitate to ask.",
+      "history": [
+        {
+          "date": "2026-11-16T07:27:06.078Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달; 이미지 생성 생략"
+        },
+        {
+          "date": "2026-11-16T07:27:06.078Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "주저하다",
+      "mnemonic": "",
+      "translation": "질문을 주저하지 마세요.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T07:27:06.078Z",
+        "model": "gpt-4.1-mini",
+        "score": null,
+        "reviews": [
+          {
+            "error": "",
+            "score": 75,
+            "passed": false,
+            "candidate": 1
+          },
+          {
+            "error": "",
+            "score": 75,
+            "passed": false,
+            "candidate": 2
+          },
+          {
+            "error": "",
+            "score": 60,
+            "passed": false,
+            "candidate": 3
+          }
+        ],
+        "summary": "독립 평가 기준을 통과한 연상이 없어 자동 이미지 제작을 보류했습니다.",
+        "candidate": ""
+      }
+    },
+    {
+      "id": "bulk-1794806722837-9-77xnafk",
+      "ipa": "/prɪˈzɝːv/",
+      "pos": "동사",
+      "word": "preserve",
+      "flags": [],
+      "image": "",
+      "notes": "CSV로 등록한 초안 · IPA와 주강세 검증 필요",
+      "scene": "",
+      "hangul": "프리저브",
+      "rework": {
+        "date": "2026-11-16T08:03:33.889Z",
+        "kind": "mnemonic",
+        "reason": "AI 자동 제작 · 관리자 최종 공개 대기",
+        "candidates": [
+          {
+            "scene": "사람이 소중한 나무를 손으로 꼭 붙잡아 보호하는 모습",
+            "anchor": "'prɪ'→'프리', 'zɝːv'→'저브' 중 '버텨' 소리 연상",
+            "reason": "'프리'와 '버텨'의 연결로 preserve의 '지속·보존' 뜻과 나무를 지키는 장면이 자연스럽게 연결됨",
+            "quality": "good",
+            "mnemonic": "프리하게 자꾸 버텨!",
+            "selfScores": {
+              "sound": 28,
+              "visual": 19,
+              "meaning": 24,
+              "natural": 23
+            }
+          },
+          {
+            "scene": "사람이 중요한 문서를 금고에 넣으며 신중하게 잠그는 모습",
+            "anchor": "'prɪ'→'비', 'zɝːv'→'저브'에서 '저장' 의미 연상",
+            "reason": "저장하는 행동이 preserve의 보존 의미를 명확히 보여주고, '비밀'과 '저장'이 발음과 의미를 함께 잡음",
+            "quality": "good",
+            "mnemonic": "비밀을 꼭 저장해!",
+            "selfScores": {
+              "sound": 27,
+              "visual": 18,
+              "meaning": 25,
+              "natural": 24
+            }
+          },
+          {
+            "scene": "사람이 자기 자리를 단단히 지키며 다른 사람을 제지하는 모습",
+            "anchor": "'prɪ'→'프리', 'zɝːv'→'저브'에서 '자리 지키다' 연상",
+            "reason": "자리 지키는 행동이 preserve의 '보존하다' 뜻과 일치하며, '프리'와 '절대 안 뺏겨'가 발음과 의미를 자연스럽게 연결함",
+            "quality": "good",
+            "mnemonic": "프리한 자리 절대 안 뺏겨!",
+            "selfScores": {
+              "sound": 26,
+              "visual": 18,
+              "meaning": 23,
+              "natural": 22
+            }
+          }
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "draft",
+      "stress": [
+        0,
+        1
+      ],
+      "example": "We preserve old photographs.",
+      "history": [
+        {
+          "date": "2026-11-16T08:03:33.889Z",
+          "kind": "auto-quality-hold",
+          "reason": "독립 평가 기준 미달; 이미지 생성 생략"
+        },
+        {
+          "date": "2026-11-16T08:03:33.889Z",
+          "kind": "batch-mnemonics-created",
+          "reason": "3 candidates, unapproved"
+        }
+      ],
+      "meaning": "보존하다",
+      "mnemonic": "",
+      "translation": "우리는 오래된 사진을 보존한다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "batchSuggestion": {
+        "date": "2026-11-16T08:03:33.889Z",
+        "model": "gpt-4.1-mini",
+        "score": null,
+        "reviews": [
+          {
+            "error": "",
+            "score": 70,
+            "passed": false,
+            "candidate": 1
+          },
+          {
+            "error": "",
+            "score": 75,
+            "passed": false,
+            "candidate": 2
+          },
+          {
+            "error": "",
+            "score": 55,
+            "passed": false,
+            "candidate": 3
+          }
+        ],
+        "summary": "독립/반대 평가 기준을 모두 통과한 연상이 없어 자동 이미지 제작을 보류했습니다.",
+        "candidate": "",
+        "vetoReason": "",
+        "strictReview": null
+      }
+    },
+    {
+      "id": "idiot-n",
+      "ipa": "[ˈɪd.i.ət]",
+      "pos": "명사",
+      "word": "idiot",
+      "flags": [],
+      "image": "assets/idiot.webp",
+      "notes": "이디오 커피 간판과 이디아 착각이 구분되어야 함. 기존 시안은 재검수 필요.",
+      "scene": "이디오 커피 앞에서 약속 장소를 잘못 읽은 것을 깨닫고 이마를 짚는다.",
+      "hangul": "이디엇",
+      "rework": null,
+      "scores": [
+        25,
+        24,
+        24,
+        19
+      ],
+      "status": "published",
+      "stress": [
+        0,
+        2
+      ],
+      "example": "He felt like an idiot for forgetting the meeting.",
+      "history": [
+        {
+          "date": "2026-11-15T10:51:28.729Z",
+          "kind": "scene-selected",
+          "newImage": "assets/samples/idiot_webtoon_v29.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/idiot.webp"
+        },
+        {
+          "date": "2026-11-15T10:53:30.609Z",
+          "kind": "admin-approved",
+          "image": "assets/samples/idiot_webtoon_v29.png"
+        },
+        {
+          "date": "2026-11-15T10:53:33.952Z",
+          "kind": "student-published",
+          "image": "assets/samples/idiot_webtoon_v29.png"
+        },
+        {
+          "date": "2026-11-15T18:27:19.881Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/preview/idiot.webp",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-15T18:27:23.942Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/samples/idiot_scene_square.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        }
+      ],
+      "meaning": "바보, 멍청한 사람",
+      "mnemonic": "이디오 커피를 이디아로 착각해 혼자 기다리다, “아, 나 진짜 바보다!”",
+      "sceneImage": "assets/samples/idiot_webtoon_v29.png",
+      "translation": "그는 약속을 잊어버려 바보 같다고 느꼈다.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "sceneImageMode": "clean",
+      "sceneCandidates": [
+        {
+          "date": "2026-11-15T10:51:28.730Z",
+          "mode": "clean",
+          "path": "assets/samples/idiot_webtoon_v29.png",
+          "source": "웹툰 스타일 새 시안 v2.9 · 검수 전",
+          "reviewedAt": "2026-11-15T10:51:28.730Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/preview/idiot.webp",
+        "assets/samples/idiot_scene_square.png"
+      ]
+    },
+    {
+      "id": "immense-adj",
+      "ipa": "[ɪˈmens]",
+      "pos": "형용사",
+      "word": "immense",
+      "flags": [
+        "awkward"
+      ],
+      "image": "assets/immense.webp",
+      "notes": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+      "scene": "작은 인물이 거대한 맨션을 올려다보며 놀란다.",
+      "hangul": "이멘스",
+      "rework": null,
+      "scores": [
+        20,
+        15,
+        20,
+        15
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        7
+      ],
+      "example": "The building was immense.",
+      "history": [
+        {
+          "date": "2026-11-15T11:28:41.076Z",
+          "kind": "image",
+          "image": "assets/immense.webp",
+          "scene": "작은 인물이 거대한 맨션을 올려다보며 놀란다.",
+          "reason": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+          "status": "draft",
+          "mnemonic": "이 맨션, 엄청 크네!"
+        },
+        {
+          "date": "2026-11-15T11:39:29.425Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/immense_20261115_113929_421299.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/immense.webp"
+        },
+        {
+          "date": "2026-11-15T11:40:23.400Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/immense_20261115_113929_421299.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/immense.webp"
+        },
+        {
+          "date": "2026-11-15T11:43:04.116Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/immense_20261115_113929_421299.png"
+        },
+        {
+          "date": "2026-11-15T11:44:30.722Z",
+          "kind": "student-published",
+          "image": "assets/generated/immense_20261115_113929_421299.png"
+        },
+        {
+          "date": "2026-11-15T17:21:26.211Z",
+          "kind": "draft-saved",
+          "status": "published"
+        },
+        {
+          "date": "2026-11-15T17:34:59.997Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/preview/immense.webp",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-15T17:35:08.363Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/uploaded_20261115_173439_036593.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/immense_20261115_113929_421299.png"
+        }
+      ],
+      "meaning": "거대한, 엄청난",
+      "mnemonic": "이 맨션, 엄청 크네!",
+      "evaluation": {
+        "date": "2026-11-15T18:03:35.133Z",
+        "model": "gpt-4.1-mini",
+        "status": "ai",
+        "reasons": [
+          "발음 'ɪˈmens'에서 '멘스'는 적절하나 '이멘스'는 다소 부자연스러움.",
+          "'이 맨션, 엄청 크네!'는 발음과 의미 연결이 어느 정도 되나, '이'가 불필요하게 들림.",
+          "뜻과 장면 연결은 명확하며 자연스러운 상황 설정임.",
+          "작은 인물이 거대한 맨션을 올려다보는 장면은 연상에 적합하고 연출 가능함."
+        ],
+        "summary": "발음 연상은 다소 억지스러운 부분이 있으나, 의미와 장면 연상은 자연스럽고 효과적임. '이' 발음이 불필요해 보이며, 좀 더 자연스러운 발음 연상 문장이 필요함."
+      },
+      "sceneImage": "assets/generated/uploaded_20261115_173439_036593.png",
+      "sceneSpeech": "맨션이 엄청 크네!",
+      "translation": "그 건물은 엄청나게 컸다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-15T11:39:29.425Z",
+          "mode": "clean",
+          "path": "assets/generated/immense_20261115_113929_421299.png",
+          "source": "AI 생성 시안",
+          "reviewedAt": "2026-11-15T11:40:23.400Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        },
+        {
+          "date": "2026-11-15T17:34:39.450Z",
+          "mode": "clean",
+          "path": "assets/generated/uploaded_20261115_173439_036593.png",
+          "source": "관리자 업로드(미검수)",
+          "reviewedAt": "2026-11-15T17:35:08.363Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/preview/immense.webp"
+      ]
+    },
+    {
+      "id": "impenetrable-adj",
+      "ipa": "[ɪmˈpen.ɪ.trə.bəl]",
+      "pos": "형용사",
+      "word": "impenetrable",
+      "flags": [
+        "awkward"
+      ],
+      "image": "assets/impenetrable.webp",
+      "notes": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+      "scene": "두꺼운 철문을 펜으로 뚫으려다 실패한다.",
+      "hangul": "임페너트러블",
+      "rework": null,
+      "scores": [
+        20,
+        20,
+        22,
+        18
+      ],
+      "status": "draft",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "The forest seemed impenetrable.",
+      "history": [
+        {
+          "date": "2026-11-15T11:45:56.229Z",
+          "kind": "image",
+          "image": "assets/impenetrable.webp",
+          "scene": "두꺼운 철문을 펜으로 뚫으려다 실패한다.",
+          "reason": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+          "status": "draft",
+          "mnemonic": "이 펜이 들어? 불가능해!"
+        },
+        {
+          "date": "2026-11-15T11:46:25.169Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/impenetrable_20261115_114625_166149.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/impenetrable.webp"
+        },
+        {
+          "date": "2026-11-15T11:46:33.621Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/impenetrable_20261115_114625_166149.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/impenetrable.webp"
+        },
+        {
+          "date": "2026-11-15T12:52:50.832Z",
+          "kind": "image",
+          "image": "assets/impenetrable.webp",
+          "scene": "두꺼운 철문을 펜으로 뚫으려다 실패한다.",
+          "reason": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+          "status": "draft",
+          "mnemonic": "이 펜이 들어? 불가능해!"
+        },
+        {
+          "date": "2026-11-15T12:53:21.130Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/impenetrable_20261115_125321_125709.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/impenetrable_20261115_114625_166149.png"
+        },
+        {
+          "date": "2026-11-15T12:53:31.511Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/impenetrable_20261115_125321_125709.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/impenetrable_20261115_114625_166149.png"
+        },
+        {
+          "date": "2026-11-15T13:43:20.826Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/impenetrable_20261115_114625_166149.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/impenetrable_20261115_125321_125709.png"
+        },
+        {
+          "date": "2026-11-15T16:51:42.357Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-15T16:51:46.119Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-15T16:53:41.912Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/impenetrable_20261115_125321_125709.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-15T16:53:47.021Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/preview/impenetrable.webp",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-15T16:56:01.770Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/uploaded_20261115_165357_535896.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/impenetrable_20261115_114625_166149.png"
+        },
+        {
+          "date": "2026-11-15T16:56:07.851Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/generated/impenetrable_20261115_114625_166149.png",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-15T16:56:21.162Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-15T16:58:28.954Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-15T16:59:21.629Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        }
+      ],
+      "meaning": "뚫을 수 없는, 통과할 수 없는",
+      "mnemonic": "이 펜이 들어? 불가능해!",
+      "evaluation": {
+        "date": "2026-11-15T12:52:29.589Z",
+        "model": "gpt-4.1-mini",
+        "status": "ai",
+        "reasons": [
+          "발음 'im-pen-trə-bəl'에서 '이 펜'은 잘 잡았으나 '트러블' 부분이 '불'로 변환된 점이 다소 억지스럽다.",
+          "한국어 문장 '이 펜이 들어? 불가능해!'는 자연스럽고 의미 전달도 명확하다.",
+          "뜻인 '뚫을 수 없는'과 '펜으로 뚫으려다 실패' 장면이 잘 연결되어 있다.",
+          "장면 설명이 간결하고 한 컷으로 연출 가능하며, 대사도 짧아 효과적이다."
+        ],
+        "summary": "발음 연상은 일부 억지스러운 부분이 있으나, 한국어 문장과 뜻 연결, 장면 연출은 적절하다."
+      },
+      "sceneImage": "assets/generated/uploaded_20261115_165357_535896.png",
+      "sceneSpeech": "이 펜이 들어? 불가능해!",
+      "translation": "그 숲은 통과할 수 없을 것처럼 보였다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "speechChecked": false,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-15T16:53:57.864Z",
+          "mode": "clean",
+          "path": "assets/generated/uploaded_20261115_165357_535896.png",
+          "source": "관리자 업로드(미검수)",
+          "reviewedAt": "2026-11-15T16:56:01.770Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/generated/impenetrable_20261115_125321_125709.png",
+        "assets/preview/impenetrable.webp",
+        "assets/generated/impenetrable_20261115_114625_166149.png"
+      ]
+    },
+    {
+      "id": "rebel-n",
+      "ipa": "[ˈreb.əl]",
+      "pos": "명사",
+      "word": "rebel",
+      "flags": [],
+      "image": "assets/rebel-n.webp",
+      "notes": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+      "scene": "벌을 받으라는 지시에 팔짱을 끼고 반발하는 인물.",
+      "hangul": "레벌",
+      "rework": null,
+      "scores": [
+        15,
+        20,
+        20,
+        15
+      ],
+      "status": "published",
+      "stress": [
+        0,
+        3
+      ],
+      "example": "The rebel refused to obey the king.",
+      "history": [
+        {
+          "date": "2026-11-15T12:29:57.407Z",
+          "kind": "image",
+          "image": "assets/rebel-n.webp",
+          "scene": "벌을 받으라는 지시에 팔짱을 끼고 반발하는 인물.",
+          "reason": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+          "status": "draft",
+          "mnemonic": "내가 벌 받으라고? 절대 안 해!"
+        },
+        {
+          "date": "2026-11-15T12:30:26.785Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/rebel_20261115_123026_773105.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/rebel-n.webp"
+        },
+        {
+          "date": "2026-11-15T12:30:35.506Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/rebel_20261115_123026_773105.png",
+          "previousMode": "legacy-crop",
+          "previousSceneImage": "assets/preview/rebel-n.webp"
+        },
+        {
+          "date": "2026-11-15T12:54:33.785Z",
+          "kind": "image",
+          "image": "assets/rebel-n.webp",
+          "scene": "벌을 받으라는 지시에 팔짱을 끼고 반발하는 인물.",
+          "reason": "기존 코믹 스타일을 세련된 한국 웹툰 스타일로 변경. 인물과 말풍선이 잘리지 않도록 정사각형 전체 구도를 새로 제작. 발음연상 문장과 거대한 맨션 설정은 유지. 나뭇잎과 불필요한 정원 장식 제거.",
+          "status": "draft",
+          "mnemonic": "내가 벌 받으라고? 절대 안 해!"
+        },
+        {
+          "date": "2026-11-15T12:58:11.472Z",
+          "kind": "generated-image",
+          "newImage": "assets/generated/rebel_20261115_125811_468921.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/rebel_20261115_123026_773105.png"
+        },
+        {
+          "date": "2026-11-15T13:49:04.022Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/rebel_20261115_125811_468921.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/rebel_20261115_123026_773105.png"
+        },
+        {
+          "date": "2026-11-15T18:30:02.868Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-15T18:30:24.600Z",
+          "kind": "scene-candidate-deleted",
+          "image": "assets/preview/rebel-n.webp",
+          "reason": "관리자가 이미지 후보 목록에서 삭제함 (원본 파일 유지)"
+        },
+        {
+          "date": "2026-11-15T18:30:49.565Z",
+          "kind": "draft-saved",
+          "status": "draft"
+        },
+        {
+          "date": "2026-11-15T18:41:50.343Z",
+          "kind": "scene-selected",
+          "newImage": "assets/generated/uploaded_20261115_183039_059484.png",
+          "previousMode": "clean",
+          "previousSceneImage": "assets/generated/rebel_20261115_125811_468921.png"
+        },
+        {
+          "date": "2026-11-15T18:42:05.951Z",
+          "kind": "admin-approved",
+          "image": "assets/generated/uploaded_20261115_183039_059484.png",
+          "qualityScore": 70,
+          "previousFlags": [
+            "awkward"
+          ],
+          "previousRework": null,
+          "qualityWarnings": [
+            "품질평가 70점 (권장 85점 미만)",
+            "기존 품질 경고: 억지 한국어"
+          ]
+        },
+        {
+          "date": "2026-11-15T18:42:05.951Z",
+          "kind": "student-published",
+          "image": "assets/generated/uploaded_20261115_183039_059484.png"
+        }
+      ],
+      "meaning": "반항자, 반역자",
+      "mnemonic": "내가 벌 받으라고? 절대 안 해!",
+      "evaluation": {
+        "date": "2026-11-15T18:30:55.701Z",
+        "model": "gpt-4.1-mini",
+        "status": "ai",
+        "reasons": [
+          "'rebel'의 IPA [ˈreb.əl]과 '레벌' 발음은 대체로 유사하지만, '레벌'이 한국어로 자연스럽지 않고 어색함.",
+          "한국어 문장 '내가 벌 받으라고? 절대 안 해!'는 의미 연결은 적절하나, 발음 연상과 자연스러운 표현에서 다소 억지스러운 느낌이 있음.",
+          "'반항자, 반역자' 뜻과 '벌 받으라는 지시에 반발' 장면은 잘 맞으나, 연상 문장과 장면이 좀 더 직관적일 필요가 있음.",
+          "한 컷 장면 설명은 가능하나, 팔짱 끼고 반발하는 인물 묘사가 다소 단순하여 시각적 연출이 제한적임."
+        ],
+        "summary": "발음과 의미 연결은 어느 정도 이루어졌으나, 한국어 발음 연상과 자연스러운 문장 구성에서 개선이 필요하다. 장면 묘사도 좀 더 구체적이고 생동감 있게 다듬어야 한다."
+      },
+      "sceneImage": "assets/generated/uploaded_20261115_183039_059484.png",
+      "sceneSpeech": "내가 벌 받으라고? 절대 안 해!",
+      "translation": "그 반역자는 왕에게 복종하기를 거부했다.",
+      "imageChecked": true,
+      "sourceChecked": true,
+      "speechChecked": true,
+      "sceneImageMode": "clean",
+      "speechRequired": true,
+      "sceneCandidates": [
+        {
+          "date": "2026-11-15T12:30:26.785Z",
+          "mode": "clean",
+          "path": "assets/generated/rebel_20261115_123026_773105.png",
+          "source": "AI 생성 시안",
+          "reviewedAt": "2026-11-15T12:30:35.506Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        },
+        {
+          "date": "2026-11-15T12:58:11.472Z",
+          "mode": "clean",
+          "path": "assets/generated/rebel_20261115_125811_468921.png",
+          "source": "AI 생성 시안",
+          "reviewedAt": "2026-11-15T13:49:04.022Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        },
+        {
+          "date": "2026-11-15T18:30:39.388Z",
+          "mode": "clean",
+          "path": "assets/generated/uploaded_20261115_183039_059484.png",
+          "source": "관리자 업로드(미검수)",
+          "reviewedAt": "2026-11-15T18:41:50.343Z",
+          "reviewStatus": "selected",
+          "rejectionReason": ""
+        }
+      ],
+      "hiddenSceneCandidates": [
+        "assets/preview/rebel-n.webp"
+      ]
+    },
+    {
+      "id": "rebel-v",
+      "ipa": "[rɪˈbel]",
+      "pos": "동사",
+      "word": "rebel",
+      "flags": [],
+      "image": "assets/rebel-v.webp",
+      "notes": "동사는 둘째 음절 강세.",
+      "scene": "벨을 누르라는 지시를 들은 사람이 거절하며 반항한다.",
+      "hangul": "리벨",
+      "rework": {
+        "date": "2026. 11. 15. 오후 8:04:35",
+        "kind": "mnemonic",
+        "reason": "관리자가 직접 재작업 요청",
+        "candidates": [
+          "",
+          "",
+          ""
+        ],
+        "mnemonicApproved": false
+      },
+      "scores": [
+        22,
+        23,
+        24,
+        19
+      ],
+      "status": "rejected",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "The students rebelled against the rule.",
+      "history": [
+        {
+          "date": "2026-11-15T11:04:35.576Z",
+          "kind": "rework-start",
+          "status": "draft"
+        }
+      ],
+      "meaning": "반항하다, 저항하다",
+      "mnemonic": "네가 벨 눌러! 싫어요!",
+      "sceneImage": "assets/preview/rebel-v.webp",
+      "translation": "학생들은 그 규칙에 반항했다.",
+      "imageChecked": false,
+      "sourceChecked": false,
+      "sceneImageMode": "legacy-crop"
+    },
+    {
+      "id": "allow-v",
+      "ipa": "[əˈlaʊ]",
+      "pos": "동사",
+      "word": "allow",
+      "flags": [
+        "awkward"
+      ],
+      "image": "",
+      "notes": "기존 억지 연상 폐기",
+      "scene": "",
+      "hangul": "얼라우",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "rejected",
+      "stress": [
+        2,
+        5
+      ],
+      "example": "",
+      "meaning": "허락하다",
+      "mnemonic": "",
+      "translation": "",
+      "imageChecked": false,
+      "sourceChecked": false
+    },
+    {
+      "id": "belong-v",
+      "ipa": "[bɪˈlɔːŋ]",
+      "pos": "동사",
+      "word": "belong",
+      "flags": [
+        "awkward"
+      ],
+      "image": "",
+      "notes": "기존 억지 연상 폐기",
+      "scene": "",
+      "hangul": "빌롱",
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "rejected",
+      "stress": [
+        2,
+        6
+      ],
+      "example": "",
+      "meaning": "~에 속하다",
+      "mnemonic": "",
+      "translation": "",
+      "imageChecked": false,
+      "sourceChecked": false
+    }
+  ],
+  "version": 153
+}
