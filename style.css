@@ -358,3 +358,8 @@ body.readable-large .achievement-callout strong{font-size:18px}body.readable-lar
 /* v5.2.6: long phonetic-association copy must wrap instead of clipping */
 .onecut-mnemonic{white-space:normal!important;max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:keep-all;text-wrap:pretty}
 @media(max-width:600px){.onecut-mnemonic{line-height:1.55;padding:11px 12px}}
+
+/* v4: 모바일 카드 스크롤 보조 */
+.to-top{display:none;position:fixed;right:16px;bottom:18px;z-index:60;border:1px solid #d6dbe5;background:#fff;color:#2a3a52;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:0 6px 18px rgba(24,35,51,.18)}
+.to-top:active{transform:translateY(1px)}
+@media(max-width:770px){.to-top{display:block}}
