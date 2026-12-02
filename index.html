@@ -32,7 +32,8 @@
 function applyModule(){cards=allCards.filter(c=>String(c.module||'english')===module);idx=0;}
 function setModule(m){module=m;try{localStorage.setItem('onecut_module',m)}catch{}applyModule();document.querySelectorAll('[data-module]').forEach(b=>b.classList.toggle('primary',b.dataset.module===m));$('moduleNote').textContent=m==='english'?'영어 단어 카드':'한자 카드';stopSpeech();render();}
 async function sync(){stopSpeech();const prev=cards[idx]?.id;
- try{let st=await OneCutCloud.status();allCards=st.configured?await OneCutCloud.published():api.published();
+ try{allCards=await publishedRetry();
+  window.onecutSyncError='';
   try{localStorage.setItem(ONECUT_CARDS_CACHE,JSON.stringify(allCards));}catch{}}
  catch(err){
   window.onecutSyncError=err.message;console.warn('공개 카드 조회 실패, 로컬 캐시 사용:',err.message);
@@ -49,6 +50,17 @@ async function sync(){stopSpeech();const prev=cards[idx]?.id;
 
 // 오프라인/서버다운 시 마지막으로 받은 카드를 사용 (검은 화면 방지)
 const ONECUT_CARDS_CACHE='onecut_published_cards_cache_v1';
+
+// Render 슬립/일시 오류 대응: published()를 backoff로 재시도. 슬립 후 신규 카드/이미지를 받기 위함.
+async function publishedRetry(maxTries=3){
+ let lastErr;
+ for(let i=0;i<maxTries;i++){
+  try{let st=await OneCutCloud.status();return st.configured?await OneCutCloud.published():api.published();}
+  catch(e){lastErr=e;if(i===maxTries-1)throw e;await new Promise(r=>setTimeout(r,2000*(i+1)));}
+ }
+ throw lastErr;
+}
+
 function readCardsCache(){try{const v=JSON.parse(localStorage.getItem(ONECUT_CARDS_CACHE)||'[]');return Array.isArray(v)?v:[];}catch{return [];}}
 
 let studentEmail='',studentUserId='',saving=false,pendingSave=false,assignments=[],activeAssignment=null;
