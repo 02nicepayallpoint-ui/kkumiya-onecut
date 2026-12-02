@@ -32,8 +32,12 @@
 function applyModule(){cards=allCards.filter(c=>String(c.module||'english')===module);idx=0;}
 function setModule(m){module=m;try{localStorage.setItem('onecut_module',m)}catch{}applyModule();document.querySelectorAll('[data-module]').forEach(b=>b.classList.toggle('primary',b.dataset.module===m));$('moduleNote').textContent=m==='english'?'영어 단어 카드':'한자 카드';stopSpeech();render();}
 async function sync(){stopSpeech();const prev=cards[idx]?.id;
- try{let st=await OneCutCloud.status();allCards=st.configured?await OneCutCloud.published():api.published();}
- catch(err){allCards=[];window.onecutSyncError=err.message;console.warn('공개 카드 조회 실패:',err.message);}
+ try{let st=await OneCutCloud.status();allCards=st.configured?await OneCutCloud.published():api.published();
+  try{localStorage.setItem(ONECUT_CARDS_CACHE,JSON.stringify(allCards));}catch{}}
+ catch(err){
+  window.onecutSyncError=err.message;console.warn('공개 카드 조회 실패, 로컬 캐시 사용:',err.message);
+  allCards=readCardsCache();
+ }
  try{module=localStorage.getItem('onecut_module')||'english'}catch{}
  try{
   const adminToken=sessionStorage.getItem('onecut_admin_token');
@@ -42,6 +46,11 @@ async function sync(){stopSpeech();const prev=cards[idx]?.id;
   const nav=$('adminNav');if(nav)nav.hidden=!isAdmin;
  }catch{}
  applyModule();idx=Math.max(0,cards.findIndex(c=>c.id===prev));studyOrder=cards.map((_,i)=>i);if(quiz&&!quiz.questionIds.every(id=>cards.some(c=>c.id===id)))quiz=null;if(dailySession&&!dailySession.ids.every(id=>cards.some(c=>c.id===id)))dailySession=null;render()}
+
+// 오프라인/서버다운 시 마지막으로 받은 카드를 사용 (검은 화면 방지)
+const ONECUT_CARDS_CACHE='onecut_published_cards_cache_v1';
+function readCardsCache(){try{const v=JSON.parse(localStorage.getItem(ONECUT_CARDS_CACHE)||'[]');return Array.isArray(v)?v:[];}catch{return [];}}
+
 let studentEmail='',studentUserId='',saving=false,pendingSave=false,assignments=[],activeAssignment=null;
 // Keep guest and signed-in students' local progress completely separate.
 // Never silently merge a guest's or a different student's history into the current account.
@@ -528,4 +537,8 @@ function renderExam(){
  if(type==='listening'&&$('examListen'))$('examListen').onclick=()=>playSpeech(c.word,'word',false);
  if(isWrong){if($('examWrongSpeak'))$('examWrongSpeak').onclick=()=>playSpeech(c.word,'word',false);if($('examWrongExampleSpeak')&&c.example)$('examWrongExampleSpeak').onclick=()=>playSpeech(c.example,'example',false);}document.querySelectorAll('[data-exam-choice]').forEach(b=>b.onclick=()=>submitExamAnswer(b.dataset.examChoice));if($('examSubmitSpell'))$('examSubmitSpell').onclick=()=>submitExamAnswer($('examSpelling').value);if($('examNext'))$('examNext').onclick=()=>{if(n>=examState.count)finishExam();else{examState.cursor++;examState.answered=false;examState.selected='';renderExam()}}
 }
-</script></body></html>
+</script>
+<script>
+if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{});});}
+</script>
+</body></html>
