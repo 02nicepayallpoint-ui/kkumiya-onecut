@@ -18,3 +18,9 @@ AI 발음연상 영단어 학습앱 통합본입니다.
 
 - 학생: http://localhost:8766/
 - 관리자: http://localhost:8766/admin.html
+
+
+## 두 PC 작업 / 운영 문서
+- `WORKFLOW_2PC.md` — 두 PC에서 pull/작업/commit/push 동기화
+- `OPERATIONS.md` — PC-off, 슬립 방지, Supabase
+- `AGENTS.md`, `DESIGN_GUIDE.md`, `PROJECT_STATUS.md`, `CHANGELOG.md`
