@@ -1,6 +1,6 @@
 // Service Worker: app shell + image caching so a brief server hiccup doesn't show a blank screen.
-const SHELL_CACHE = 'kkumiya-shell-v2';
-const IMG_CACHE = 'kkumiya-img-v2';
+const SHELL_CACHE = 'kkumiya-shell-v3';
+const IMG_CACHE = 'kkumiya-img-v3';
 const SHELL = ['./', './index.html', './style.css', './shared.js', './cloud.js', './student-cloud.js', './site.webmanifest'];
 
 self.addEventListener('install', e => {
