@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>꿈이야 · 한컷 학습</title><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f4f1fb"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="/assets/icon-192.png"><link rel="icon" href="/assets/icon-192.png"><script>try{var t=localStorage.getItem('onecut_theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}</script><link rel="stylesheet" href="style.css?v=5.3.0"><script>try{if(localStorage.getItem('onecut_font_size')==='large')document.documentElement.classList.add('font-large-preload')}catch(e){}</script></head><body class="student-view"><header><div class="top"><div class="logo">꿈이야 <span class="small">kkumiya · 한컷 학습</span></div><div class="module-tabs" aria-label="학습 모듈"><button class="btn primary" data-module="english" type="button">영어</button><button class="btn" data-module="hanja" type="button">한자</button><span class="small" id="moduleNote">영어 단어 카드</span></div><div class="readability-controls" aria-label="글자 크기 설정"><span class="readability-label">글자 크기</span><button class="btn" data-font-size="normal" type="button" aria-pressed="true">기본</button><button class="btn" data-font-size="large" type="button" aria-pressed="false">크게</button></div><button class="btn theme-toggle" id="themeToggle" type="button" aria-label="다크 모드 전환" aria-pressed="false"><span id="themeIcon">🌙</span></button><nav id="adminNav" hidden><a href="admin.html">관리자</a></nav></div></header><button type="button" id="toTop" class="to-top" aria-label="페이지 상단으로 이동">↑ <span>상단으로</span></button><main><h1>한 컷 보면, 단어가 기억난다.</h1><p class="sub">AI 맞춤 5단어 · 발음 듣기 · 한컷 연상 · 퀴즈 · 취약단어 · 장기복습을 혼자 진행합니다.</p><section class="panel" id="studentAuthPanel" style="margin:0 0 14px;padding:15px">
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>꿈이야 · 한컷 학습</title><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f4f1fb"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="/assets/icon-192.png"><link rel="icon" href="/assets/icon-192.png"><script>try{var m=localStorage.getItem('onecut_theme')||'auto';var t=m;if(m==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;document.documentElement.dataset.accent=localStorage.getItem('onecut_accent')||'purple';}catch(e){}</script><link rel="stylesheet" href="style.css?v=5.4.0"><script>try{if(localStorage.getItem('onecut_font_size')==='large')document.documentElement.classList.add('font-large-preload')}catch(e){}</script></head><body class="student-view"><header><div class="top"><div class="logo">꿈이야 <span class="small">kkumiya · 한컷 학습</span></div><div class="module-tabs" aria-label="학습 모듈"><button class="btn primary" data-module="english" type="button">영어</button><button class="btn" data-module="hanja" type="button">한자</button><span class="small" id="moduleNote">영어 단어 카드</span></div><div class="readability-controls" aria-label="글자 크기 설정"><span class="readability-label">글자 크기</span><button class="btn" data-font-size="normal" type="button" aria-pressed="true">기본</button><button class="btn" data-font-size="large" type="button" aria-pressed="false">크게</button></div><div class="theme-wrap"><button class="btn theme-toggle" id="themeToggle" type="button" aria-label="테마 설정" aria-expanded="false" aria-controls="themeMenu"><span id="themeIcon">🌓</span></button><div class="theme-menu" id="themeMenu" hidden><div class="theme-group"><span class="theme-label">모드</span><div class="seg" role="group" aria-label="모드 선택"><button class="btn seg-btn" data-mode="light" type="button" aria-pressed="false">라이트</button><button class="btn seg-btn" data-mode="dark" type="button" aria-pressed="false">다크</button><button class="btn seg-btn" data-mode="auto" type="button" aria-pressed="false">자동</button></div></div><div class="theme-group"><span class="theme-label">포인트 컬러</span><div class="accent-row" role="group" aria-label="포인트 컬러 선택"><button class="accent-dot" data-accent="purple" type="button" aria-label="퍼플" aria-pressed="false"></button><button class="accent-dot" data-accent="pink" type="button" aria-label="핑크" aria-pressed="false"></button><button class="accent-dot" data-accent="mint" type="button" aria-label="민트" aria-pressed="false"></button><button class="accent-dot" data-accent="amber" type="button" aria-label="앰버" aria-pressed="false"></button></div></div></div></div><nav id="adminNav" hidden><a href="admin.html">관리자</a></nav></div></header><button type="button" id="toTop" class="to-top" aria-label="페이지 상단으로 이동">↑ <span>상단으로</span></button><main><h1>한 컷 보면, 단어가 기억난다.</h1><p class="sub">AI 맞춤 5단어 · 발음 듣기 · 한컷 연상 · 퀴즈 · 취약단어 · 장기복습을 혼자 진행합니다.</p><section class="panel" id="studentAuthPanel" style="margin:0 0 14px;padding:15px">
  <div class="row" style="flex-wrap:wrap;gap:8px;align-items:center">
  <strong>내 학습기록</strong><span class="small" id="studentAuthState">게스트 모드 · 이 브라우저에만 저장</span>
  <button class="btn" id="studentLoginToggle" type="button">학생 로그인 / 회원가입</button>
@@ -576,23 +576,39 @@ function renderExam(){
 if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{});});}
 </script>
 <script>
-// v4.2: VIBE PURPLE / CYBER DARK theme toggle
+// v4.3: theme controller — mode (light/dark/auto) + accent palette
 (function(){
  const root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
- function paint(t){
-  root.dataset.theme=t;
+ const mq=matchMedia('(prefers-color-scheme: dark)');
+ const MODE_KEY='onecut_theme',ACCENT_KEY='onecut_accent';
+ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+ let mode=store.get(MODE_KEY)||'auto';
+ const ICONS={light:'☀️',dark:'🌙',auto:'🌓'};
+ function resolve(m){return m==='auto'?(mq.matches?'dark':'light'):(m==='dark'?'dark':'light')}
+ function paint(){
+  const t=resolve(mode),accent=store.get(ACCENT_KEY)||'purple';
+  root.dataset.theme=t;root.dataset.accent=accent;
   if(meta)meta.content=t==='dark'?'#08050f':'#f4f1fb';
-  const b=document.getElementById('themeToggle'),icon=document.getElementById('themeIcon');
-  if(b){b.setAttribute('aria-pressed',String(t==='dark'));b.setAttribute('aria-label',t==='dark'?'라이트 모드로 전환':'다크 모드로 전환');}
-  if(icon)icon.textContent=t==='dark'?'☀️':'🌙';
+  const icon=document.getElementById('themeIcon');
+  if(icon)icon.textContent=ICONS[mode]||'🌓';
+  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+  document.querySelectorAll('.accent-dot').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.accent===accent)));
  }
- paint(root.dataset.theme==='dark'?'dark':'light');
- const btn=document.getElementById('themeToggle');
- if(btn)btn.addEventListener('click',()=>{
-  const next=root.dataset.theme==='dark'?'light':'dark';
-  try{localStorage.setItem('onecut_theme',next)}catch(e){}
-  paint(next);
- });
+ paint();
+ const btn=document.getElementById('themeToggle'),menu=document.getElementById('themeMenu');
+ function setOpen(open){
+  if(!menu||!btn)return;
+  menu.hidden=!open;btn.setAttribute('aria-expanded',String(open));
+ }
+ if(btn&&menu){
+  btn.addEventListener('click',e=>{e.stopPropagation();setOpen(menu.hidden)});
+  menu.addEventListener('click',e=>e.stopPropagation());
+  document.addEventListener('click',()=>setOpen(false));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){setOpen(false);btn.focus()}});
+  document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;store.set(MODE_KEY,mode);paint()}));
+  document.querySelectorAll('.accent-dot').forEach(b=>b.addEventListener('click',()=>{store.set(ACCENT_KEY,b.dataset.accent);paint()}));
+ }
+ mq.addEventListener('change',()=>{if(mode==='auto')paint()});
 })();
 </script>
 </body></html>
