@@ -1,6 +1,6 @@
 // Service Worker: app shell + image caching so a brief server hiccup doesn't show a blank screen.
 const SHELL_CACHE = 'kkumiya-shell-v3';
-const IMG_CACHE = 'kkumiya-img-v3';
+const IMG_CACHE = 'kkumiya-img-v4';
 const SHELL = ['./', './index.html', './style.css', './shared.js', './cloud.js', './student-cloud.js', './site.webmanifest'];
 
 self.addEventListener('install', e => {
@@ -21,13 +21,17 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // 이미지: cache-first
+  // 이미지: cache-first. 캐시 미스일 때는 HTTP 캐시의 오래된 404/오류를 재사용하지 않도록
+  // no-cache로 재검증하고, 실제 이미지 응답(content-type image/*)만 캐시에 저장한다.
   if (/\.(webp|png|jpe?g|gif|svg|ico)$/i.test(url.pathname)) {
     e.respondWith(
       caches.open(IMG_CACHE).then(cache =>
         cache.match(req).then(hit =>
-          hit || fetch(req).then(res => {
-            if (res && res.ok) cache.put(req, res.clone());
+          hit || fetch(req, { cache: 'no-cache' }).then(res => {
+            const type = (res && res.headers.get('content-type')) || '';
+            if (res && res.ok && type.toLowerCase().startsWith('image/')) {
+              cache.put(req, res.clone()).catch(() => {});
+            }
             return res;
           }).catch(() => hit)
         )

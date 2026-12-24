@@ -1514,13 +1514,25 @@ class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
+    def send_response(self, code, message=None):
+        self._onecut_status = code
+        super().send_response(code, message)
+
     def end_headers(self):
         # Static images are immutable and cached by the CDN/browser; HTML/JS stay fresh.
-        route = self.path.split('?', 1)[0].lower()
-        if route.endswith(('.webp', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.ico')):
-            self.send_header('Cache-Control', 'public, max-age=31536000, immutable')
-        else:
-            self.send_header('Cache-Control', 'no-store, max-age=0')
+        # Only successful responses get immutable caching. Missing images (404) must be
+        # no-store: otherwise browsers/CDN keep serving the cached 404 for a year even
+        # after the file is deployed to the same URL.
+        if not any(b'cache-control' in line.lower() for line in (getattr(self, '_headers_buffer', None) or [])):
+            route = self.path.split('?', 1)[0].lower()
+            code = getattr(self, '_onecut_status', 0)
+            is_image = route.endswith(('.webp', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.ico'))
+            if code in (200, 304) and is_image:
+                self.send_header('Cache-Control', 'public, max-age=31536000, immutable')
+            elif code in (200, 304):
+                self.send_header('Cache-Control', 'no-store, max-age=0')
+            else:
+                self.send_header('Cache-Control', 'no-store')
         super().end_headers()
 
     def send_json(self, code, data):
