@@ -439,11 +439,13 @@ function preloadImages(){
  }
 }
 
-// 카드 시작점(3번 이미지 위치)으로 스크롤
+// 카드 시작점(단어 타이틀 위치)으로 스크롤
 function scrollToCardStart(){
- const el=$('content');if(!el)return;
+ const el=document.querySelector('.onecut-word')||$('content');if(!el)return;
  const y=el.getBoundingClientRect().top+window.scrollY;
- window.scrollTo({top:Math.max(0,y-70),behavior:'smooth'});
+ const header=document.querySelector('header');
+ const offset=(header&&getComputedStyle(header).position==='sticky')?header.getBoundingClientRect().height+8:12;
+ window.scrollTo({top:Math.max(0,y-offset),behavior:'smooth'});
 }
 // 상단으로 버튼 (4번 이미지 위치 = 검색 영역 상단)
 $('toTop').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
